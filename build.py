@@ -36,7 +36,7 @@ def guides_menu():
         if x['id'] == SELF_ID: li.append(f'<li class="cur"><a href="{e(url)}" aria-current="page">{e(x["title"])}</a></li>')
         elif live and url: li.append(f'<li><a href="{e(url)}">{e(x["title"])}</a></li>')
         else: li.append(f'<li class="soon" aria-disabled="true">{e(x["title"])}<small>coming soon</small></li>')
-    return '<details id="gd"><summary aria-label="All comparison guides">Guides ▾</summary><ul role="list">' + ''.join(li) + '</ul></details>'
+    return '<details id="gd" class="gh-guides"><summary aria-label="All comparison guides">Guides ▾</summary><ul role="list">' + ''.join(li) + '</ul></details>'
 
 GAP = re.compile(r'\[GAP[^\]]*\]', re.I)
 CONF = re.compile(r'conflict|discrepan|\bvs\.?\b|disagree', re.I)
@@ -273,9 +273,11 @@ crm = open(os.path.join(OUT, 'base.css')).read()
 page = f'''<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{TITLE}</title><link rel="icon" href="favicon.svg" type="image/svg+xml"><link rel="manifest" href="manifest.webmanifest"><meta name="theme-color" content="#111827"><meta name="color-scheme" content="light">
 <style>{crm}#pst tr.stk td{{background:#1F3864;color:#fff;font-weight:700;letter-spacing:.01em;padding:.65rem .8rem}}#pst td.lab,#act td.lab{{background:#e8f5e9}}#pst td.typ{{background:#fff8e1}}#pst td.opt{{background:#e3f2fd}}.stb{{display:inline-block;padding:.1rem .45rem;border-radius:999px;font-size:.85em;font-weight:600}}.stb.lab{{background:#c8e6c9;color:#1b5e20}}.stb.typ{{background:#ffe082;color:#5d4037}}.stb.opt{{background:#bbdefb;color:#0d47a1}}</style></head><body>
-<header><h1>{TITLE}</h1>{guides_menu()}<span class="pass">{len(comp)} US-approved catheters · updated {updated}</span>
-<nav class="tabs"><button data-t="cmp" class="on">Comparison</button><button data-t="gen">Generators</button><button data-t="map">Mapping systems</button><button data-t="sh">Sheaths &amp; transseptal</button><button data-t="dx">Diagnostic &amp; ICE</button><button data-t="rep">Reprocessed</button><button data-t="ps">Procedure stacks</button><button data-t="acc">Accessories</button><button data-t="nus">Non-US &amp; pipeline</button><button data-t="nts">Notes &amp; gaps</button><button data-t="src">Sources</button></nav>
-<div class="flt catf" id="catflt"><select id="ffam" aria-label="Family"><option value="">All families</option>{opt(families)}</select><select id="fcat" aria-label="Category"><option value="">All categories</option></select><span class="cnt" id="fcn"></span></div></header>
+<div class="gh-top"><div class="gh-brand"><h1>{TITLE}</h1><span class="pass gh-meta">{len(comp)} US-approved catheters · updated {updated}</span></div>
+{guides_menu()}</div>
+<header class="gh">
+<nav class="tabs gh-tabs" aria-label="Sections"><button data-t="cmp" class="on">Comparison</button><button data-t="gen">Generators</button><button data-t="map">Mapping systems</button><button data-t="sh">Sheaths &amp; transseptal</button><button data-t="dx">Diagnostic &amp; ICE</button><button data-t="rep">Reprocessed</button><button data-t="ps">Procedure stacks</button><button data-t="acc">Accessories</button><button data-t="nus">Non-US &amp; pipeline</button><button data-t="nts">Notes &amp; gaps</button><button data-t="src">Sources</button></nav>
+<div class="gh-tools"><div class="gh-scope"><div class="flt catf" id="catflt"><select id="ffam" aria-label="Family"><option value="">All families</option>{opt(families)}</select><select id="fcat" aria-label="Category"><option value="">All categories</option></select><span class="cnt" id="fcn"></span></div></div><div class="gh-display"></div><div class="gh-actions"></div></div></header>
 <main>
 <section id="cmp" class="pane on">
 <div class="flt"><input id="q" placeholder="Filter (product, spec, indication…)" aria-label="Filter"><select id="fe"><option value="">All energy types</option>{opt(energies)}</select><select id="fm"><option value="">All manufacturers</option>{opt(mfrs)}</select>

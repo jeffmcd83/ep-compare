@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-25",
+ "updated": "2026-12-01",
  "comparison": [
   {
    "ID": "D01",
@@ -12350,6 +12350,14 @@
   {
    "Category": "IFU gap fill 11/25/2026",
    "Note": "Filled Diagnostic & ICE: X01 PENTARAY NAV eco French size (7 Fr), usable length (115 cm) and spacing (4-4-4 / 2-6-2 mm) for D128207/08/10/11 from FDA K190785 (S281); X05 DECANAV French size (7 F), usable length (115 cm), 10 poles, 2-8-2 mm spacing, 2.4 mm tip from the J&J US product page (S282). No conflicts with existing values."
+  },
+  {
+   "Category": "Spot-check 11/26/2026",
+   "Note": "Spot-checks, all match: D13 QDOT MICRO indications (Type I AFL \u226518 y; drug-refractory recurrent symptomatic PAF with 3D EAM), 7.5 F shaft / 8 F rings, sheath < 8.5 F caution, 3.5 mm tip dome and CARTO 3 contact-force wording vs FDA SSED P210027 (S47); D13 usable length still not stated in the SSED, left blank. D17 TactiCath SE A-TCSE-D/F/J and -DD/DF/FF/FJ/JJ: 8 F, 2-2-2 mm, 3.5 mm tip, 115 cm vs the Abbott catalog (S61). Procedure-stack coverage reviewed: every ablation catheter D01\u2013D23 already has stacks for each labeled indication. P030031/S126 wording: FDA PMA page still returns a wait page and no approval-order PDF is posted, so the D20 gap stays. No values changed; site not republished."
+  },
+  {
+   "Category": "Next (11/26/2026)",
+   "Note": "Next small steps: (1) keep trying P030031/S126 wording; (2) fill D11 DE STSF and D13 QDOT MICRO usable length from a J&J US spec page naming the exact model; (3) look for a US-labeled HeartLight X3 IFU (S71 replacement); (4) add missing sourced accessories (cables, patches, tubing) to thin stack slots; (5) keep re-checking the Volt and TactiFlex Duo SSEDs."
   }
  ],
  "categories": [
