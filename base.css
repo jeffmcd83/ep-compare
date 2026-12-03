@@ -111,8 +111,41 @@ tr.diff td,tr.diff td.attr{background:inherit}#bd tr.diff td{background:#fff}#bd
 td.ls{vertical-align:top}.lsb,.rcb{max-height:220px!important;overflow:auto;padding-bottom:16px;-webkit-mask-image:linear-gradient(#000 calc(100% - 22px),transparent);mask-image:linear-gradient(#000 calc(100% - 22px),transparent);overscroll-behavior:contain}
 body.vstacked #bd td.attr,body.vstacked #bd tr.diff td.attr{background:#f1f5f9;position:relative}body.vstacked #bd tr.sec td.attr{background:#1e293b}body.vstacked #bd td+td{border-left:0}body.vstacked #bd tr:nth-child(even) td{background:#fafbfc}body.vstacked #bd tr:nth-child(even) td.attr{background:#eef1f5}
 body.vstacked #hd th+th{border-left:0}body.vstacked #hd th:not(.attr){border-top-width:3px;margin-top:4px}
-.pane{display:none}.pane.on{display:block}#rt td{font-size:12.5px;min-width:130px;max-width:300px}#rt td:nth-child(2){min-width:200px;position:sticky;left:0;background:#fff;z-index:1}#rt th:nth-child(2){position:sticky;left:0;z-index:3}
-#rt thead th{position:sticky;top:0;z-index:2;width:auto}td.gap{background:#fff6db!important}mark.gp{background:#fde68a;color:#78350f;border-radius:4px;padding:0 3px;font-size:11px;font-weight:700}
+.pane{display:none}.pane.on{display:block}#rt td{font-size:12.5px;min-width:130px;max-width:300px}
+#rt thead th{position:sticky;top:0;z-index:3;width:auto;background:#f8fafc}td.gap{background:#fff6db!important}mark.gp{background:#fde68a;color:#78350f;border-radius:4px;padding:0 3px;font-size:11px;font-weight:700}
 td.cf,li.cfn{box-shadow:inset 3px 0 0 #dc2626}.cfb{display:inline-block;background:#fee2e2;color:#b91c1c;border-radius:999px;padding:0 7px;font-size:10.5px;font-weight:700;white-space:nowrap}
 a{color:var(--acc);word-break:break-all}a.sid{word-break:normal;font-weight:600;margin-right:3px}td.sl small{color:#667}.lg{font-size:12px;color:#556;margin:0 0 8px}.nc ul{margin:4px 0;padding-left:18px}.nc li{margin:4px 0}#nt,#st{min-width:700px;font-size:13px}
-@media(max-width:700px){#rt td:nth-child(2){min-width:150px}}
+@media(max-width:700px){#rt{--ep-c1:100px;--ep-c2:150px}}
+
+/* === Frozen first column(s): solid rail so scrolled cells never show through.
+   Comparison freezes Manufacturer + Product; other tables freeze the first column.
+   border-collapse:separate is required — collapse lets adjacent text bleed under sticky cells. */
+.wrap table,.rwrap table{border-collapse:separate;border-spacing:0}
+.wrap thead th,.rwrap thead th{position:sticky;top:0;z-index:3;background:#f8fafc;color:#334155}
+.wrap td:first-child:not([colspan]),.wrap th:first-child,
+.rwrap td:first-child:not([colspan]),.rwrap th:first-child{
+  position:sticky;left:0;z-index:2;background:#f8fafc;font-weight:600;color:#334155;
+  box-shadow:8px 0 8px -6px rgba(15,23,42,.16)
+}
+.wrap thead th:first-child,.rwrap thead th:first-child{z-index:4;background:#f8fafc}
+.wrap td:first-child:not([colspan]).gap,.rwrap td:first-child:not([colspan]).gap,
+.wrap td.gap:first-child,.rwrap td.gap:first-child{background:#fff6db}
+
+/* Comparison: two-column identity rail (Manufacturer | Product). Product is NOT left:0 —
+   that older rule slid it over Manufacturer and the remaining attribute headers. */
+#rt{--ep-c1:140px;--ep-c2:220px}
+#rt th:nth-child(1),#rt td:nth-child(1){
+  position:sticky;left:0;z-index:2;
+  width:var(--ep-c1);min-width:var(--ep-c1);max-width:var(--ep-c1);
+  background:#f8fafc;box-shadow:none;box-sizing:border-box
+}
+#rt th:nth-child(2),#rt td:nth-child(2){
+  position:sticky;left:var(--ep-c1);z-index:2;
+  width:var(--ep-c2);min-width:var(--ep-c2);max-width:var(--ep-c2);
+  background:#f8fafc;box-sizing:border-box;
+  box-shadow:8px 0 8px -6px rgba(15,23,42,.18);
+  border-right:1px solid var(--line)
+}
+#rt thead th:nth-child(1),#rt thead th:nth-child(2){z-index:5;background:#f8fafc;color:#334155}
+#rt td.gap:nth-child(1),#rt td.gap:nth-child(2){background:#fff6db}
+#rt td.cf:nth-child(1),#rt td.cf:nth-child(2){background:#f8fafc}
