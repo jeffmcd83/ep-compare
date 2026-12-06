@@ -269,6 +269,116 @@ sr = ''.join(f'<tr><td><b>{e(s["Source ID"])}</b></td><td>{e(s["Title / descript
 updated = datetime.date.today().isoformat()
 opt = lambda xs: ''.join(f'<option>{e(x)}</option>' for x in xs)
 
+
+# ---- Side-by-side comparison data (embedded JSON; no data changes, same linkify/GAP/conflict logic as the row table) ----
+def _short(s, n=46):
+    s = re.sub(r'\s+', ' ', str(s or '')).strip()
+    cut = re.split(r'[;(]', s)[0].strip() or s
+    return cut if len(cut) <= n else cut[:n-1].rstrip() + '…'
+_usc = next((c for c in cols if c.startswith('US status')), None)
+SBS_SEC = [
+    ('Overview', ['Product (catheter)', 'Manufacturer', 'Family', 'Category', _usc]),
+    ('Design & dimensions', ['Energy type', 'Catheter design / form factor', 'French size (shaft; sheath)', 'Usable / working length', 'Electrode count / configuration', 'Tip / electrode / balloon size', 'Irrigation', 'Contact force sensing']),
+    ('Compatibility', ['Mapping system compatibility', 'Required generator / console']),
+    ('Regulatory', ['FDA-approved indications (catheter)', 'FDA approval date (device/indication)', 'PMA number (supplement)']),
+    ('Safety & notes', ['Notable recalls / safety notices', 'Notes / gaps for this row']),
+]
+_used = {c for _, ks in SBS_SEC for c in ks if c}
+_rest = [c for c in cols if c not in _used and c not in ('ID',)]
+SBS_SEC = [(n, [k for k in ks if k in cols]) for n, ks in SBS_SEC]
+if _rest: SBS_SEC.append(('Other', _rest))
+SBS_SRC = [('Source IDs - specs', 'Sources: specs'), ('Source IDs - regulatory', 'Sources: regulatory'), ('Source IDs - recalls/safety', 'Sources: recalls / safety')]
+sbs_rows = []
+for r in comp:
+    conf = bool(CONF.search(str(r.get('Notes / gaps for this row') or '')))
+    f = {}; gaps = 0
+    for c in cols:
+        v = r.get(c); s = '' if v is None else str(v)
+        g = (not s.strip()) or bool(GAP.search(s)); gaps += g
+        cls = 'gap' if g else ''
+        if c == 'Notes / gaps for this row' and conf: cls = 'cf'
+        body = linkify(s) if s.strip() else '<mark class="gp">[GAP]</mark>'
+        if c == 'Product (catheter)': body = f'<b>{body}</b>' + (' <span class="cfb" title="Sources disagree; see notes">⚠ conflict</span>' if conf else '')
+        f[c] = [body, cls]
+    sl = {k: srclinks(r.get(k)) for k, _ in SBS_SRC}
+    def qv(c):
+        if not c: return ''
+        s = str(r.get(c) or '')
+        return '<mark class="gp">[GAP]</mark>' if (not s.strip() or GAP.search(s)) else e(_short(s))
+    qi = [['Status', qv(_usc)], ['Energy', qv('Energy type')], ['French', qv('French size (shaft; sheath)')], ['Contact force', qv('Contact force sensing')]]
+    if gaps: qi.append(['Gaps', f'{gaps} cell' + ('s' if gaps != 1 else '')])
+    fam = str(r.get('Family') or '').strip()
+    cats = [x.strip() for x in str(r.get('Category') or '').split(';') if x.strip()]
+    name = str(r.get('Product (catheter)') or '')
+    mf_full = str(r.get('Manufacturer') or '')
+    mf_short = re.sub(r'\s*\(.*', '', mf_full).replace('Boston Scientific', 'BSC')
+    sbs_rows.append({'id': str(r.get('ID') or '').strip(), 'name': name, 'title': re.sub(r'\s*\(.*', '', name).strip() or name, 'mfr': mf_full, 'ms': mf_short,
+                     'fam': fam, 'cat': cats, 'f': f, 'sl': sl, 'qi': qi, 'conf': conf})
+SBS_DEFAULT = [i for i in ('D01', 'D05', 'D10', 'D16') if any(x['id'] == i for x in sbs_rows)]
+SBS_DATA = json.dumps({'rows': sbs_rows, 'sec': SBS_SEC, 'src': SBS_SRC, 'def': SBS_DEFAULT}, ensure_ascii=False).replace('</', '<\\/')
+
+SBS_HTML = """<div id="sbs" class="vtable"><div id="mini" aria-hidden="true"><div class="mi"></div></div><div id="dots" aria-label="Columns"></div>
+<div class="wrap" id="sbsw"><table><thead><tr id="hd"></tr></thead><tbody id="bd"><tr><td class="ld">Loading…</td></tr></tbody></table></div>
+<p class="lg2"><mark class="gp">[GAP]</mark> not found in an authoritative source (no value inferred) · <span class="cfb">⚠ conflict</span> sources disagree; both values shown · S-numbers link to the source.</p></div>
+<div id="sbsfdbg"></div><aside id="sbsfd" aria-label="Family"><div id="sbsfdh"><b></b><button type="button" id="sbsfdx">Close</button></div><div id="sbsfdb"></div></aside>"""
+
+SBS_JS = r"""<script>
+(function(){
+const S=__SBS_DATA__,R=S.rows,N=4,Q=s=>document.querySelector(s),esc=s=>String(s==null?'':s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const byId=id=>R.find(r=>r.id===id)||null;
+let sel=Array.from({length:N},(_,i)=>byId(S.def[i])),view=innerWidth<600?'compact':'table',viewX=false;
+let closed={};try{closed=JSON.parse(localStorage.getItem('ep-sbs-closed')||'{}')}catch(_){}
+const saveClosed=()=>{try{localStorage.setItem('ep-sbs-closed',JSON.stringify(closed))}catch(_){}};
+const ABR=[[/^Product.*/,'Product'],[/^US status.*/,'US status'],[/Catheter design.*/,'Design'],[/French size.*/,'French'],[/Usable.*/,'Length'],[/Electrode count.*/,'Electrodes'],[/Tip \/.*/,'Tip size'],[/Contact force.*/,'Contact force'],[/Mapping system.*/,'Mapping'],[/Required generator.*/,'Generator'],[/FDA-approved indications.*/,'Indications'],[/FDA approval date.*/,'Approved'],[/PMA number.*/,'PMA #'],[/Notable recalls.*/,'Recalls'],[/Notes \/ gaps.*/,'Notes'],[/^Sources: recalls.*/,'Src: recalls'],[/^Sources: (\w+).*/,'Src: $1']];
+const abbr=s=>{for(const[a,b]of ABR)if(a.test(s))return s.replace(a,b);return s};
+function catOK(r){const fam=Q('#ffam')?Q('#ffam').value:'',cat=Q('#fcat')?Q('#fcat').value:'';return(!fam||r.fam===fam)&&(!cat||r.cat.includes(cat))}
+function optsHTML(i){const L=R.filter(r=>catOK(r)||r===sel[i]),g={};L.forEach(r=>(g[r.mfr]=g[r.mfr]||[]).push(r));
+ return '<option value="">— choose a catheter —</option>'+Object.keys(g).map(m=>`<optgroup label="${esc(m)}">`+g[m].map(r=>`<option value="${r.id}"${sel[i]===r?' selected':''}>${esc(r.title)} · ${r.id}</option>`).join('')+'</optgroup>').join('')}
+function strip(r){return r?'<div class="strip"><div class="qit">Quick info</div>'+r.qi.map(([k,v])=>`<div><b>${esc(k)}:</b> ${v}</div>`).join('')+'</div>':''}
+function header(){
+ Q('#hd').innerHTML='<th class="attr">Attribute<div class="ce"><button id="xall" type="button">Expand all</button><button id="call" type="button">Collapse all</button></div></th>'+
+ sel.map((r,i)=>`<th data-s="${i}"><div class="vend"><span>${r?esc(r.ms):'Column '+(i+1)}</span>${r?`<button data-i="${i}" class="clr" type="button">Clear ✕</button>`:''}</div><select data-i="${i}" aria-label="Catheter ${i+1}">${optsHTML(i)}</select>${strip(r)}${r?`<button class="fam" data-i="${i}" type="button">Family ▸</button>`:''}</th>`).join('');
+ document.querySelectorAll('#hd select').forEach(s=>s.onchange=()=>{sel[+s.dataset.i]=byId(s.value);refresh()});
+ document.querySelectorAll('#hd .clr').forEach(b=>b.onclick=()=>{sel[+b.dataset.i]=null;refresh()});
+ document.querySelectorAll('#hd .fam').forEach(b=>b.onclick=()=>famOpen(+b.dataset.i));
+ Q('#xall').onclick=()=>setAll(false);Q('#call').onclick=()=>setAll(true)}
+function setAll(c){document.querySelectorAll('#bd tr.sec').forEach(t=>{closed[t.dataset.s]=c;t.classList.toggle('closed',c)});document.querySelectorAll('#bd tr[data-sec]').forEach(x=>x.hidden=c);saveClosed()}
+function secRow(n){return `<tr class="sec${closed[n]?' closed':''}" data-s="${esc(n)}"><td class="attr">${esc(n)}</td><td colspan="${N}"></td></tr>`}
+function row(label,sec,cell){return `<tr class="same" data-sec="${esc(sec)}"${closed[sec]?' hidden':''}><td class="attr"><span class="lf">${esc(label)}</span><span class="la">${esc(abbr(label))}</span></td>`+sel.map((r,i)=>r?cell(r,i):`<td class="emp" data-s="${i}"></td>`).join('')+'</tr>'}
+function stk(r){return esc(r.ms+' '+r.id)}
+function table(){let h='';
+ S.sec.forEach(([n,ks])=>{if(!ks.length)return;h+=secRow(n)+ks.map(k=>row(k,n,(r,i)=>{const c=r.f[k]||['<span class="m">—</span>',''];return `<td data-f="${esc(k)}" data-s="${i}" data-v="${stk(r)}"${c[1]?` class="${c[1]}"`:''}>${c[0]}</td>`})).join('')});
+ h+=secRow('Sources')+S.src.map(([k,l])=>row(l,'Sources',(r,i)=>`<td class="sl" data-s="${i}" data-v="${stk(r)}">${r.sl[k]||'<span class="m">—</span>'}</td>`)).join('');
+ Q('#bd').innerHTML=h;
+ document.querySelectorAll('#bd tr.sec').forEach(t=>t.onclick=()=>{const s=t.dataset.s;closed[s]=!closed[s];saveClosed();t.classList.toggle('closed',closed[s]);document.querySelectorAll('#bd tr[data-sec]').forEach(x=>{if(x.dataset.sec===s)x.hidden=!!closed[s]})})}
+function famOpen(i){const r=sel[i];if(!r)return;const L=R.filter(x=>x.fam===r.fam&&x.cat.some(c=>r.cat.includes(c)));
+ Q('#sbsfdh b').textContent='Family ▸ '+(r.cat.join(' · ')||r.fam);
+ Q('#sbsfdb').innerHTML=`<h3>${esc(r.fam)} — ${L.length} catheter${L.length===1?'':'s'} in this category</h3>`+L.map(x=>{const at=sel.indexOf(x);return `<div class="fm"><div class="hd"><b>${x.id}</b> ${esc(x.title)} <span class="raw">${esc(x.ms)}</span><span class="bt">${x===r?'<span class="raw">this column</span>':`<button type="button" data-id="${x.id}">Use in column ${i+1}</button>`}</span></div><div class="raw">${x.qi.slice(0,3).map(q=>q[1]).join(' · ')}${at>=0&&x!==r?' · already in column '+(at+1):''}</div></div>`}).join('');
+ Q('#sbsfdb').querySelectorAll('button[data-id]').forEach(b=>b.onclick=()=>{sel[i]=byId(b.dataset.id);famClose();refresh()});
+ Q('#sbsfd').classList.add('open');Q('#sbsfdbg').classList.add('open')}
+function famClose(){Q('#sbsfd').classList.remove('open');Q('#sbsfdbg').classList.remove('open')}
+Q('#sbsfdx').onclick=famClose;Q('#sbsfdbg').onclick=famClose;document.addEventListener('keydown',e=>{if(e.key==='Escape')famClose()});
+const topOff=()=>innerWidth>=721&&Q('.gh-top')?Q('.gh-top').offsetHeight:0;
+function applyView(){['table','compact','stacked'].forEach(v=>Q('#sbs').classList.toggle('v'+v,view===v));const s=Q('#view');if(s)s.value=view;drawDots();miniDraw()}
+function drawDots(){const d=Q('#dots');if(!d)return;if(view!=='compact'){d.innerHTML='';return}d.innerHTML=sel.map((r,i)=>`<button type="button" data-i="${i}" aria-label="Column ${i+1}" title="${esc(r?r.title:'Empty')}">${i+1}</button>`).join('');
+ d.querySelectorAll('button').forEach(b=>b.onclick=()=>{const w=Q('#sbsw'),th=Q('#hd').children[+b.dataset.i+1];w.scrollTo({left:th.offsetLeft-Q('#hd').children[0].offsetWidth,behavior:'smooth'})});dotSync()}
+function dotSync(){const w=Q('#sbsw'),hd=Q('#hd');if(view!=='compact'||!hd.children[1])return;const cw=hd.children[1].offsetWidth,i=Math.round(w.scrollLeft/cw);Q('#dots').querySelectorAll('button').forEach((b,j)=>b.classList.toggle('on',j===i||j===i+1));const mi=Q('#mini .mi');if(mi)mi.style.transform=`translateX(${-w.scrollLeft}px)`}
+function miniDraw(){const m=Q('#mini');if(!m)return;m.querySelector('.mi').innerHTML='<div class="ma"></div>'+sel.map((r,i)=>`<div class="mc" data-s="${i}"><b>${r?esc(r.ms):'—'}</b>${r?esc(r.title):'—'}</div>`).join('');miniVis()}
+function miniVis(){const m=Q('#mini');if(!m)return;const hd=Q('#hd'),r=hd.getBoundingClientRect(),off=topOff(),cmpv=Q('#cmp').classList.contains('on');m.classList.toggle('on',view==='compact'&&cmpv&&r.bottom<off+40&&Q('#sbsw').getBoundingClientRect().bottom>off+80);if(m.classList.contains('on')){const w=Q('#sbsw').getBoundingClientRect();m.style.top=off+'px';m.style.left=w.left+'px';m.style.width=w.width+'px'}}
+Q('#sbsw').addEventListener('scroll',dotSync,{passive:true});window.addEventListener('scroll',miniVis,{passive:true});
+window.addEventListener('resize',()=>{if(!viewX){const v=innerWidth<600?'compact':'table';if(v!==view){view=v;applyView()}}miniVis()});
+function hashStr(){return 'm='+sel.map(r=>r?r.id:'').join(',')+(viewX?'&v='+view[0]:'')}
+function setHash(){try{history.replaceState(null,'','#'+hashStr())}catch(_){}}
+function fromHash(){const p=new URLSearchParams(location.hash.slice(1));if(p.has('v')){const m={t:'table',c:'compact',s:'stacked'}[p.get('v')];if(m){view=m;viewX=true}}
+ if(p.has('m')){const ms=p.get('m').split(',');sel=Array.from({length:N},(_,i)=>byId(ms[i]||''))}}
+function refresh(){header();table();setHash();miniDraw();drawDots()}
+Q('#view').onchange=e=>{view=e.target.value;viewX=true;applyView();setHash()};
+document.querySelectorAll('nav.tabs button').forEach(b=>b.addEventListener('click',()=>{Q('#view').hidden=b.dataset.t!=='cmp';miniVis()}));
+window.sbsFilter=header;
+fromHash();applyView();refresh();
+})();
+</script>""".replace('__SBS_DATA__', SBS_DATA)
+
 crm = open(os.path.join(OUT, 'base.css')).read()
 page = f'''<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{TITLE}</title><link rel="canonical" href="{SELF_URL}"><meta property="og:url" content="{SELF_URL}"><link rel="icon" href="favicon.svg" type="image/svg+xml"><link rel="manifest" href="manifest.webmanifest"><meta name="theme-color" content="#111827"><meta name="color-scheme" content="light">
@@ -277,13 +387,15 @@ page = f'''<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name
 {guides_menu()}</div>
 <header class="gh">
 <nav class="tabs gh-tabs" aria-label="Sections"><button data-t="cmp" class="on">Comparison</button><button data-t="gen">Generators</button><button data-t="map">Mapping systems</button><button data-t="sh">Sheaths &amp; transseptal</button><button data-t="dx">Diagnostic &amp; ICE</button><button data-t="rep">Reprocessed</button><button data-t="ps">Procedure stacks</button><button data-t="acc">Accessories</button><button data-t="nus">Non-US &amp; pipeline</button><button data-t="nts">Notes &amp; gaps</button><button data-t="src">Sources</button></nav>
-<div class="gh-tools"><div class="gh-scope"><div class="flt catf" id="catflt"><select id="ffam" aria-label="Family"><option value="">All families</option>{opt(families)}</select><select id="fcat" aria-label="Category"><option value="">All categories</option></select><span class="cnt" id="fcn"></span></div></div><div class="gh-display"></div><div class="gh-actions"></div></div></header>
+<div class="gh-tools"><div class="gh-scope"><div class="flt catf" id="catflt"><select id="ffam" aria-label="Family"><option value="">All families</option>{opt(families)}</select><select id="fcat" aria-label="Category"><option value="">All categories</option></select><span class="cnt" id="fcn"></span></div></div><div class="gh-display"><select id="view" class="ctl" aria-label="View"><option value="table">Table view</option><option value="compact">Compact view</option><option value="stacked">Stacked view</option></select></div><div class="gh-actions"></div></div></header>
 <main>
 <section id="cmp" class="pane on">
+{SBS_HTML}
+<details id="rowlist" open><summary>All catheters: row-by-row table (filter by text, energy, manufacturer, gaps, conflicts)</summary>
 <div class="flt"><input id="q" placeholder="Filter (product, spec, indication…)" aria-label="Filter"><select id="fe"><option value="">All energy types</option>{opt(energies)}</select><select id="fm"><option value="">All manufacturers</option>{opt(mfrs)}</select>
 <label class="tg"><input type="checkbox" id="fg"> Rows with gaps</label><label class="tg"><input type="checkbox" id="fc"> Rows with conflicts</label><span class="cnt" id="n"></span></div>
 <p class="lg"><mark class="gp">[GAP]</mark> not found in an authoritative source (no value inferred) · <span class="cfb">⚠ conflict</span> sources disagree; both values shown · click a header to sort</p>
-<div class="wrap rwrap"><table id="rt"><thead><tr>{th}</tr></thead><tbody>{''.join(trs)}</tbody></table></div></section>
+<div class="wrap rwrap"><table id="rt"><thead><tr>{th}</tr></thead><tbody>{''.join(trs)}</tbody></table></div></details></section>
 <section id="gen" class="pane"><div class="nc"><p>US FDA-approved ablation generators and consoles. <mark class="gp">[GAP]</mark> = not found in an authoritative source.</p></div><div class="wrap rwrap"><table id="gt"><thead><tr>{gth}</tr></thead><tbody>{"".join(gtr)}</tbody></table></div></section>
 <section id="map" class="pane"><div class="nc"><p>US FDA-cleared 3D electroanatomic mapping / navigation systems. <mark class="gp">[GAP]</mark> = not found in an authoritative source.</p></div><div class="wrap rwrap"><table id="mt"><thead><tr>{mth}</tr></thead><tbody>{"".join(mtr)}</tbody></table></div></section>
 <section id="sh" class="pane"><div class="nc"><p>US FDA-cleared EP access tools: steerable and fixed-curve sheaths, transseptal needles, dilators and RF wires. <mark class="gp">[GAP]</mark> = not found in an authoritative source.</p></div><div class="wrap rwrap"><table id="st"><thead><tr>{sth}</tr></thead><tbody>{"".join(str_)}</tbody></table></div></section>
@@ -326,7 +438,7 @@ function recount(){{
   const pane=document.querySelector('.pane.on'); if(!pane||!$('#fcn')) return;
   if(pane.id==='nts'||pane.id==='src'){{$('#fcn').textContent=''; $('#catflt').hidden=true; return;}}
   $('#catflt').hidden=false;
-  const rows=[...pane.querySelectorAll('tbody tr')];
+  const rows=[...(pane.id==='cmp'?document.querySelectorAll('#rt tbody tr'):pane.querySelectorAll('tbody tr'))];
   const vis=rows.filter(r=>!r.hidden).length;
   $('#fcn').textContent=vis+' of '+rows.length+' shown';
 }}
@@ -348,7 +460,7 @@ function sf(){{
   }});
   if($('#pn')) $('#pn').textContent=vstk+' of '+stacks+' stacks · '+vis+' of '+rows+' rows';
 }}
-function applyAll(){{f();rf();sf();filterOther();recount();}}
+function applyAll(){{f();rf();sf();filterOther();recount();if(window.sbsFilter)window.sbsFilter();}}
 document.querySelectorAll('nav.tabs button').forEach(b=>b.onclick=()=>{{document.querySelectorAll('nav.tabs button,.pane').forEach(x=>x.classList.remove('on'));b.classList.add('on');$('#'+b.dataset.t).classList.add('on');applyAll()}});
 ['#q','#fe','#fm','#fg','#fc'].forEach(s=>$(s).addEventListener('input',applyAll));
 ['#rq','#fr','#fd','#rfg'].forEach(s=>{{const el=$(s);if(el)el.addEventListener('input',applyAll)}});
@@ -358,7 +470,7 @@ $('#fcat').addEventListener('input',applyAll);
 fillCats();applyAll();
 let sc=-1,sd=1;document.querySelectorAll('#rt th[data-c]').forEach(h=>h.onclick=()=>{{const i=+h.dataset.c;sd=sc==i?-sd:1;sc=i;document.querySelectorAll('#rt .ar').forEach(a=>a.textContent='');h.querySelector('.ar').textContent=sd>0?' ▲':' ▼';const tb=$('#rt tbody');rs.sort((a,b)=>sd*a.cells[i].textContent.localeCompare(b.cells[i].textContent,undefined,{{numeric:true}})).forEach(r=>tb.appendChild(r))}});
 if('serviceWorker'in navigator)navigator.serviceWorker.register('sw.js');
-</script></body></html>'''
+</script>{SBS_JS}</body></html>'''
 open(os.path.join(OUT, 'index.html'), 'w').write(page)
 # Offline support: cache name changes every build so browsers pick up new data
 open(os.path.join(OUT, 'sw.js'), 'w').write("const P='ep-',C=P+'%s';self.addEventListener('install',e=>{self.skipWaiting();e.waitUntil(caches.open(C).then(c=>c.addAll(['./','./favicon.svg','./data/ep.json','./manifest.webmanifest'])))});self.addEventListener('activate',e=>e.waitUntil(caches.keys().then(k=>Promise.all(k.filter(x=>x.startsWith(P)&&x!==C).map(x=>caches.delete(x)))).then(()=>self.clients.claim())));self.addEventListener('fetch',e=>{if(e.request.method!=='GET')return;const u=new URL(e.request.url);if(u.origin!==location.origin)return;e.respondWith(caches.open(C).then(c=>fetch(e.request,{cache:'no-cache'}).then(r=>{if(r.ok)c.put(e.request,r.clone());return r}).catch(()=>c.match(e.request,{ignoreSearch:true}))))});" % datetime.datetime.now().strftime('%Y%m%d%H%M%S'))
