@@ -7,7 +7,7 @@ XLSX = sys.argv[1] if len(sys.argv) > 1 else '/cursor/stores/store-d369e846-de0e
 GUIDES = sys.argv[2] if len(sys.argv) > 2 else '/workspace/guides.json'
 OUT = os.path.dirname(os.path.abspath(__file__))
 SELF_ID = 'ep'
-SELF_URL = 'https://jeffmcd83.github.io/ep-compare/'
+SELF_URL = 'https://ep.cardiocrossreference.com/'
 TITLE = 'EP Ablation Catheter Comparison Guide'
 e = lambda s: html.escape('' if s is None else str(s))
 
@@ -271,7 +271,7 @@ opt = lambda xs: ''.join(f'<option>{e(x)}</option>' for x in xs)
 
 crm = open(os.path.join(OUT, 'base.css')).read()
 page = f'''<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>{TITLE}</title><link rel="icon" href="favicon.svg" type="image/svg+xml"><link rel="manifest" href="manifest.webmanifest"><meta name="theme-color" content="#111827"><meta name="color-scheme" content="light">
+<title>{TITLE}</title><link rel="canonical" href="{SELF_URL}"><meta property="og:url" content="{SELF_URL}"><link rel="icon" href="favicon.svg" type="image/svg+xml"><link rel="manifest" href="manifest.webmanifest"><meta name="theme-color" content="#111827"><meta name="color-scheme" content="light">
 <style>{crm}#pst tr.stk td{{background:#1F3864;color:#fff;font-weight:700;letter-spacing:.01em;padding:.65rem .8rem}}#pst td.lab,#act td.lab{{background:#e8f5e9}}#pst td.typ{{background:#fff8e1}}#pst td.opt{{background:#e3f2fd}}.stb{{display:inline-block;padding:.1rem .45rem;border-radius:999px;font-size:.85em;font-weight:600}}.stb.lab{{background:#c8e6c9;color:#1b5e20}}.stb.typ{{background:#ffe082;color:#5d4037}}.stb.opt{{background:#bbdefb;color:#0d47a1}}</style></head><body>
 <div class="gh-top"><div class="gh-brand"><h1>{TITLE}</h1><span class="pass gh-meta">{len(comp)} US-approved catheters · updated {updated}</span></div>
 {guides_menu()}</div>

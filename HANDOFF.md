@@ -1,5 +1,5 @@
 # HANDOFF — EP Ablation Catheter Comparison guide
-Live: https://jeffmcd83.github.io/ep-compare/  ·  Written 2026-10-14
+Live: https://ep.cardiocrossreference.com/  ·  Written 2026-10-14
 
 ## How it's built
 - **Source data:** the EP xlsx (default path in `build.py`, EP Bot's store; copy in the backup repo) + `/workspace/ep/` FDA PDFs.
