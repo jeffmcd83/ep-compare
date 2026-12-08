@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06",
+ "updated": "2026-12-07",
  "comparison": [
   {
    "ID": "D01",
@@ -1034,16 +1034,16 @@
    "Family": "Sheaths",
    "Category": "Steerable",
    "Type": "Steerable sheath",
-   "Inner / outer French size": "8.5 F (S136, S138); 11 F (S137). Inner vs outer not stated [GAP]",
+   "Inner / outer French size": "8.5 F ID / 11.5 F OD (S226, 8.5 F models); 11 F (S137), inner vs outer not stated [GAP]",
    "Usable length": "11 F: 71 cm (S137); 8.5 F: 61 cm (G408318, G408319), 71 cm (408309, G408320, 408310, G408321, G408324) or 82 cm (G408332) (S184)",
    "Curve options": "Small, medium (S136); large curl (S138)",
    "Deflection (uni/bi)": "Bi-directional (asymmetrical): 180\u00b0 clockwise / 90\u00b0 counterclockwise (S136, S137, S138)",
    "Compatible ablation catheters (exact models per IFU)": "[GAP] Not named in the 510(k) summaries",
-   "Mapping visibility": "[GAP] Not stated",
+   "Mapping visibility": "Radiopaque tip marker (Pt/Ir), sheath filled with barium sulfate (fluoroscopy) (S226); sheath filled with radiopaque material (S136, S137, S138); with tip marker (S184). EAM [GAP]",
    "FDA 510(k)/PMA number": "K061363; K081645; K083402; K083083; K110450",
    "FDA clearance date": "07/12/2006 (original); 05/10/2011 (latest found)",
-   "Source IDs": "S136, S137, S138, S184",
-   "Source URLs (all for this row)": "[S136] https://www.accessdata.fda.gov/cdrh_docs/pdf6/K061363.pdf\n[S137] https://www.accessdata.fda.gov/cdrh_docs/pdf8/K083402.pdf\n[S138] https://www.accessdata.fda.gov/cdrh_docs/pdf8/K081645.pdf\n[S184] https://www.cardiovascular.abbott/us/en/hcp/products/electrophysiology/access-introducers/agilis-nxt/ordering-information.html",
+   "Source IDs": "S136, S137, S138, S184, S226",
+   "Source URLs (all for this row)": "[S136] https://www.accessdata.fda.gov/cdrh_docs/pdf6/K061363.pdf\n[S137] https://www.accessdata.fda.gov/cdrh_docs/pdf8/K083402.pdf\n[S138] https://www.accessdata.fda.gov/cdrh_docs/pdf8/K081645.pdf\n[S184] https://www.cardiovascular.abbott/us/en/hcp/products/electrophysiology/access-introducers/agilis-nxt/ordering-information.html\n[S226] https://www.accessdata.fda.gov/cdrh_docs/pdf25/K250305.pdf",
    "Notes / gaps for this row": "Also listed as a compatible sheath for the VersaCross Connect dilator (S151)."
   },
   {
@@ -1055,7 +1055,7 @@
    "Type": "Steerable sheath (large bore)",
    "Inner / outer French size": "13 F inner diameter (S139, S140); outer [GAP]",
    "Usable length": "71 cm usable; 91 cm lumen length (SI-1371-S, -M, -L) (S184)",
-   "Curve options": "Medium and large curl added in K243493 (S140); original curl [GAP]",
+   "Curve options": "Small (SI-1371-S, 18.4 mm), medium (SI-1371-M, 24.8 mm), large (SI-1371-L, 45.1 mm) (S184); medium and large curl added in K243493 (S140)",
    "Deflection (uni/bi)": "Bi-directional: \u2265180\u00b0 clockwise / \u226590\u00b0 counterclockwise (S140); originally \u2265135\u00b0 clockwise (S139)",
    "Compatible ablation catheters (exact models per IFU)": "[GAP] Not named in the 510(k) summaries",
    "Mapping visibility": "Radiopaque tip marker (fluoroscopy) (S139); EAM [GAP]",
@@ -1073,15 +1073,15 @@
    "Category": "Steerable, cryo / PFA",
    "Type": "Steerable sheath (cryo/PFA balloon access)",
    "Inner / outer French size": "10 F and 12 F (models in S142); inner vs outer [GAP]",
-   "Usable length": "[GAP]",
+   "Usable length": "65.5 cm (AccessGUDID \"Length\"; 10FCC13, 10FCC20, 12FCC13, 12FCC20) [Verify]",
    "Curve options": "13 mm or 20 mm tip (S142)",
-   "Deflection (uni/bi)": "[GAP]",
+   "Deflection (uni/bi)": "Bi-directional (S284)",
    "Compatible ablation catheters (exact models per IFU)": "PulseSelect (\u226510 Fr ID, FlexCath Contour 10 Fr; D01, S01, S02); Arctic Front Advance Pro (12 Fr ID FlexCath Contour; D03, S12, S13). Not from a sheath IFU",
-   "Mapping visibility": "[GAP]",
+   "Mapping visibility": "Radiopaque marker (S284); EAM [GAP]",
    "FDA 510(k)/PMA number": "K232321",
    "FDA clearance date": "10/31/2023",
-   "Source IDs": "S141, S142, S01, S02, S12, S13",
-   "Source URLs (all for this row)": "[S141] https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K232321\n[S142] https://www.accessdata.fda.gov/cdrh_docs/pdf23/K233691.pdf\n[S01] https://www.accessdata.fda.gov/cdrh_docs/pdf23/P230017B.pdf\n[S02] https://www.medtronic.com/content/dam/medtronic-wide/public/united-states/products/surgical-energy/ablation/cas-pulseselect-catheter-components-spec-sheet.pdf\n[S12] https://www.medtronic.com/en-us/healthcare-professionals/products/surgical-energy/ablation/cryoablation/catheters/arctic-front-advance-pro-cardiac-cryoablation-catheter.html\n[S13] https://www.accessdata.fda.gov/cdrh_docs/pdf10/P100010S098B.pdf",
+   "Source IDs": "S141, S142, S01, S02, S12, S13, S283, S284",
+   "Source URLs (all for this row)": "[S141] https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K232321\n[S142] https://www.accessdata.fda.gov/cdrh_docs/pdf23/K233691.pdf\n[S01] https://www.accessdata.fda.gov/cdrh_docs/pdf23/P230017B.pdf\n[S02] https://www.medtronic.com/content/dam/medtronic-wide/public/united-states/products/surgical-energy/ablation/cas-pulseselect-catheter-components-spec-sheet.pdf\n[S12] https://www.medtronic.com/en-us/healthcare-professionals/products/surgical-energy/ablation/cryoablation/catheters/arctic-front-advance-pro-cardiac-cryoablation-catheter.html\n[S13] https://www.accessdata.fda.gov/cdrh_docs/pdf10/P100010S098B.pdf\n[S283] https://accessgudid.nlm.nih.gov/devices/00763000659080\n[S284] https://www.medtronic.com/en-us/healthcare-professionals/products/surgical-energy/ablation/cryoablation/steerable-sheaths/flexcath-contour-steerable-sheath.html",
    "Notes / gaps for this row": "510(k) summary PDF for K232321 not posted; specs from the FlexCath Cross summary (S142)."
   },
   {
@@ -1091,16 +1091,16 @@
    "Family": "Sheaths",
    "Category": "Steerable, cryo-rated",
    "Type": "Steerable sheath (cryo balloon access)",
-   "Inner / outer French size": "12 F (S143); outer [GAP]",
+   "Inner / outer French size": "12 Fr ID / 15 Fr OD (S285, 4FC12)",
    "Usable length": "65 cm; dilator 87 cm overall (S144)",
    "Curve options": "[GAP]",
    "Deflection (uni/bi)": "Unidirectional (S143, S158)",
-   "Compatible ablation catheters (exact models per IFU)": "[GAP] Not named in the 510(k) summaries",
+   "Compatible ablation catheters (exact models per IFU)": "Size statement (not named models): ablation catheter compatibility up to 10.5 Fr (S285, 4FC12); K223824 comparison table: facilitates use with catheters up to 10.5F in diameter (S144)",
    "Mapping visibility": "Radiopaque markers (S144); EAM [GAP]",
    "FDA 510(k)/PMA number": "K123591; K202620",
    "FDA clearance date": "12/27/2012; 11/13/2020",
-   "Source IDs": "S143, S144, S158",
-   "Source URLs (all for this row)": "[S143] https://www.accessdata.fda.gov/cdrh_docs/pdf12/K123591.pdf\n[S144] https://www.accessdata.fda.gov/cdrh_docs/pdf22/K223824.pdf\n[S158] https://www.accessdata.fda.gov/cdrh_docs/pdf20/K202620.pdf",
+   "Source IDs": "S143, S144, S158, S285",
+   "Source URLs (all for this row)": "[S143] https://www.accessdata.fda.gov/cdrh_docs/pdf12/K123591.pdf\n[S144] https://www.accessdata.fda.gov/cdrh_docs/pdf22/K223824.pdf\n[S158] https://www.accessdata.fda.gov/cdrh_docs/pdf20/K202620.pdf\n[S285] https://www.medtronic.com/en-us/healthcare-professionals/products/surgical-energy/ablation/cryoablation/steerable-sheaths/flexcath-advance-steerable-sheath.html",
    "Notes / gaps for this row": "Predicate for POLARSHEATH (S144)."
   },
   {
@@ -1115,7 +1115,7 @@
    "Curve options": "[GAP] Single curve; size not stated",
    "Deflection (uni/bi)": "Unidirectional to 180\u00b0, with active straightening (S145, S146)",
    "Compatible ablation catheters (exact models per IFU)": "FARAWAVE / FARAWAVE NAV (FARAPULSE system component; S17, S18). The sheath 510(k) does not name catheter models",
-   "Mapping visibility": "[GAP]",
+   "Mapping visibility": "Radiopaque marker(s) (S145); EAM [GAP]",
    "FDA 510(k)/PMA number": "K233248; K262165",
    "FDA clearance date": "12/11/2023; 07/24/2026",
    "Source IDs": "S145, S146, S17, S18",
@@ -1148,16 +1148,16 @@
    "Family": "Sheaths",
    "Category": "Steerable, visualized",
    "Type": "Steerable sheath (visualized)",
-   "Inner / outer French size": "8.5 F (S148); inner vs outer [GAP]",
-   "Usable length": "[GAP]",
-   "Curve options": "Three models (S148); curve sizes [GAP]",
+   "Inner / outer French size": "8.5 F ID / 11.5 F OD (D138501, D138502, D138503) (S230)",
+   "Usable length": "71 cm (D138501, D138502, D138503) (S230)",
+   "Curve options": "Small (D138501, 17 mm), medium (D138502, 22 mm), large (D138503, 50 mm) (S230); three curve sizes small, medium, large (S147)",
    "Deflection (uni/bi)": "Bi-directional: 180\u00b0 clockwise / \u2265180\u00b0 counterclockwise (S148)",
    "Compatible ablation catheters (exact models per IFU)": "VARIPULSE (8.5F ID, CARTO VIZIGO or similar; D10, S33, S34). The sheath 510(k) does not name catheter models",
    "Mapping visibility": "Four ring electrodes; curve visualized on compatible CARTO 3 systems (S148); radiopaque tip marker (S148)",
    "FDA 510(k)/PMA number": "K170997; K231412",
    "FDA clearance date": "07/25/2017; 07/10/2023",
-   "Source IDs": "S147, S148, S33, S34",
-   "Source URLs (all for this row)": "[S147] https://www.accessdata.fda.gov/cdrh_docs/pdf17/K170997.pdf\n[S148] https://www.accessdata.fda.gov/cdrh_docs/pdf23/K231412.pdf\n[S33] https://www.accessdata.fda.gov/cdrh_docs/pdf24/P240006B.pdf\n[S34] https://www.jnjmedtech.com/en-US/product/VARIPULSE-Pulsed-Field-Ablation-PFA-Platform",
+   "Source IDs": "S147, S148, S33, S34, S230",
+   "Source URLs (all for this row)": "[S147] https://www.accessdata.fda.gov/cdrh_docs/pdf17/K170997.pdf\n[S148] https://www.accessdata.fda.gov/cdrh_docs/pdf23/K231412.pdf\n[S33] https://www.accessdata.fda.gov/cdrh_docs/pdf24/P240006B.pdf\n[S34] https://www.jnjmedtech.com/en-US/product/VARIPULSE-Pulsed-Field-Ablation-PFA-Platform\n[S230] https://www.accessdata.fda.gov/cdrh_docs/pdf21/K212165.pdf",
    "Notes / gaps for this row": null
   },
   {
@@ -1243,16 +1243,16 @@
    "Family": "Transseptal tools",
    "Category": "Needles, RF",
    "Type": "RF transseptal needle",
-   "Inner / outer French size": "[GAP]",
-   "Usable length": "[GAP]",
-   "Curve options": "[GAP]",
+   "Inner / outer French size": "Shaft OD 18 ga (1.3 mm) (S232); 56 cm model NRG-E-56-32-C0: proximal 19 ga / distal 22 ga (S286). Inner not stated [GAP]. Gauge, not French size.",
+   "Usable length": "71, 89 or 98 cm usable (S232); 56 cm needle length (NRG-E-56-32-C0) (S287)",
+   "Curve options": "C0 (standard curve), C1 (large curve) (S232, S289)",
    "Deflection (uni/bi)": "Not applicable",
    "Compatible ablation catheters (exact models per IFU)": "Not applicable; used with BMC Radiofrequency Perforation Generator (K013904) (S153)",
-   "Mapping visibility": "[GAP]",
+   "Mapping visibility": "Radiopaque tip marker (fluoroscopy); \"Locate the RF needle on your mapping system\" (S287)",
    "FDA 510(k)/PMA number": "K073326",
    "FDA clearance date": "05/28/2008",
-   "Source IDs": "S153",
-   "Source URLs (all for this row)": "[S153] https://www.accessdata.fda.gov/cdrh_docs/pdf7/K073326.pdf",
+   "Source IDs": "S153, S232, S286, S287, S289",
+   "Source URLs (all for this row)": "[S153] https://www.accessdata.fda.gov/cdrh_docs/pdf7/K073326.pdf\n[S232] https://www.accessdata.fda.gov/cdrh_docs/pdf21/K213584.pdf\n[S286] https://www.bostonscientific.com/content/dam/bostonscientific/region/na/us/healthcare-professionals/products/rm/transseptal-access/EP-1557409-EN-NRG-Brochure.pdf\n[S287] https://www.bostonscientific.com/us/en/healthcare-professionals/products/transseptal-access-devices/nrg-transseptal-needle/fp00000288.html\n[S289] https://accessgudid.nlm.nih.gov/devices/00685447015093",
    "Notes / gaps for this row": null
   },
   {
@@ -1262,16 +1262,16 @@
    "Family": "Transseptal tools",
    "Category": "Needles, mechanical",
    "Type": "Mechanical transseptal needle",
-   "Inner / outer French size": "[GAP]",
-   "Usable length": "[GAP]",
-   "Curve options": "Curved distal section (S154); curve names [GAP]",
+   "Inner / outer French size": "18 ga; max OD 1.3 mm / min ID 0.50 mm (S231). Gauge, not French size.",
+   "Usable length": "71 cm (407200, 407201, G407208); 89 cm (407205); 98 cm (407206, 407207) (S231)",
+   "Curve options": "BRK curve (407200, 407205, 407206); BRK-1 curve (407201, 407207); BRK XS curve (G407208) (S231)",
    "Deflection (uni/bi)": "Not applicable",
    "Compatible ablation catheters (exact models per IFU)": "Not applicable; mates with the St. Jude Medical transseptal introducer dilator (S154)",
    "Mapping visibility": "[GAP]",
    "FDA 510(k)/PMA number": "K122587; K072278",
    "FDA clearance date": "02/07/2013",
-   "Source IDs": "S154",
-   "Source URLs (all for this row)": "[S154] https://www.accessdata.fda.gov/cdrh_docs/pdf12/K122587.pdf",
+   "Source IDs": "S154, S231",
+   "Source URLs (all for this row)": "[S154] https://www.accessdata.fda.gov/cdrh_docs/pdf12/K122587.pdf\n[S231] https://www.accessdata.fda.gov/cdrh_docs/pdf26/K262917.pdf",
    "Notes / gaps for this row": null
   },
   {
@@ -1343,11 +1343,11 @@
    "Curve options": "[GAP]",
    "Deflection (uni/bi)": "Bi-directional (S67)",
    "Compatible ablation catheters (exact models per IFU)": "Globe catheter 601-01000 (S67, S66)",
-   "Mapping visibility": "[GAP]",
+   "Mapping visibility": "Radiopaque tip marker (fluoroscopy) (S288)",
    "FDA 510(k)/PMA number": "K250529 (sheath); P240044 (system)",
    "FDA clearance date": "06/03/2025",
-   "Source IDs": "S157, S67, S66",
-   "Source URLs (all for this row)": "[S157] https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K250529\n[S67] https://kardium.com/wp-content/uploads/2026/04/410-00004-EN-USA-Product-Spec-Sheet-1.pdf\n[S66] https://www.accessdata.fda.gov/cdrh_docs/pdf24/P240044B.pdf",
+   "Source IDs": "S157, S67, S66, S288",
+   "Source URLs (all for this row)": "[S157] https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K250529\n[S67] https://kardium.com/wp-content/uploads/2026/04/410-00004-EN-USA-Product-Spec-Sheet-1.pdf\n[S66] https://www.accessdata.fda.gov/cdrh_docs/pdf24/P240044B.pdf\n[S288] https://www.accessdata.fda.gov/cdrh_docs/pdf25/K250529.pdf",
    "Notes / gaps for this row": "Hydrophilic coating (S67)."
   }
  ],
@@ -11972,6 +11972,62 @@
    "Source type": "OEM spec page",
    "Used for device rows": "X05",
    "Accessed": "2026-11-25"
+  },
+  {
+   "Source ID": "S283",
+   "Title / description": "AccessGUDID device record, Medtronic FlexCath Contour Steerable Sheath 10FCC13 (DI 00763000659080; K232321): Device Sizes \"Length: 65.5 Centimeter\", \"Catheter shaft size 10 Fr\"; same 65.5 cm Length on 10FCC20, 12FCC13, 12FCC20 records",
+   "URL": "https://accessgudid.nlm.nih.gov/devices/00763000659080",
+   "Source type": "FDA AccessGUDID",
+   "Used for device rows": "A03",
+   "Accessed": "12/07/2026"
+  },
+  {
+   "Source ID": "S284",
+   "Title / description": "Medtronic US product page, FlexCath Contour Steerable Sheath (10FCC13, 10FCC20, 12FCC13, 12FCC20): bi-directional deflection; radiopaque marker; compatible catheter sizes 7-9.5 Fr (10 Fr sheath) and 7-10.5 Fr (12 Fr sheath)",
+   "URL": "https://www.medtronic.com/en-us/healthcare-professionals/products/surgical-energy/ablation/cryoablation/steerable-sheaths/flexcath-contour-steerable-sheath.html",
+   "Source type": "OEM product page",
+   "Used for device rows": "A03",
+   "Accessed": "12/07/2026"
+  },
+  {
+   "Source ID": "S285",
+   "Title / description": "Medtronic US product page, FlexCath Advance Steerable Sheath (4FC12): 12 Fr ID / 15 Fr OD, 65 cm usable, 81 cm overall; ablation catheter compatibility up to 10.5 Fr; radiopaque marker band",
+   "URL": "https://www.medtronic.com/en-us/healthcare-professionals/products/surgical-energy/ablation/cryoablation/steerable-sheaths/flexcath-advance-steerable-sheath.html",
+   "Source type": "OEM product page",
+   "Used for device rows": "A04",
+   "Accessed": "12/07/2026"
+  },
+  {
+   "Source ID": "S286",
+   "Title / description": "Boston Scientific US NRG Transseptal Needle brochure (EP-1557409): specifications table with needle lengths and compatible transseptal sheaths; 56 cm model proximal 19 ga / distal 22 ga",
+   "URL": "https://www.bostonscientific.com/content/dam/bostonscientific/region/na/us/healthcare-professionals/products/rm/transseptal-access/EP-1557409-EN-NRG-Brochure.pdf",
+   "Source type": "OEM brochure",
+   "Used for device rows": "A12",
+   "Accessed": "12/07/2026"
+  },
+  {
+   "Source ID": "S287",
+   "Title / description": "Boston Scientific US product page, NRG Transseptal Needle: needle curves C0, C1; needle lengths 56, 71, 89, 98 cm; ordering table with product codes; radiopaque tip marker; mapping-system visualization claim",
+   "URL": "https://www.bostonscientific.com/us/en/healthcare-professionals/products/transseptal-access-devices/nrg-transseptal-needle/fp00000288.html",
+   "Source type": "OEM product page",
+   "Used for device rows": "A12",
+   "Accessed": "12/07/2026"
+  },
+  {
+   "Source ID": "S288",
+   "Title / description": "FDA 510(k) summary K250529 (06/03/2025): Globe Introducer (601-01001), Kardium; 16F ID / 21F OD, 71 cm usable; bi-directional (clockwise \u226590\u00b0, counterclockwise \u226545\u00b0); radiopaque tip marker",
+   "URL": "https://www.accessdata.fda.gov/cdrh_docs/pdf25/K250529.pdf",
+   "Source type": "FDA 510(k) summary",
+   "Used for device rows": "A17",
+   "Accessed": "12/07/2026"
+  },
+  {
+   "Source ID": "S289",
+   "Title / description": "AccessGUDID device records, Baylis NRG RF Transseptal Kit (e.g., NTK-710-8555S DI 00685447015093 \"Standard Curve C0\"; NTK-711-8555S DI 00685447015086 \"Large Curve C1\"): curve names for NRG C0/C1",
+   "URL": "https://accessgudid.nlm.nih.gov/devices/00685447015093",
+   "Source type": "FDA AccessGUDID",
+   "Used for device rows": "A12",
+   "Accessed": "12/07/2026"
   }
  ],
  "notes": [
@@ -12358,6 +12414,18 @@
   {
    "Category": "Next (11/26/2026)",
    "Note": "Next small steps: (1) keep trying P030031/S126 wording; (2) fill D11 DE STSF and D13 QDOT MICRO usable length from a J&J US spec page naming the exact model; (3) look for a US-labeled HeartLight X3 IFU (S71 replacement); (4) add missing sourced accessories (cables, patches, tubing) to thin stack slots; (5) keep re-checking the Volt and TactiFlex Duo SSEDs."
+  },
+  {
+   "Category": "Proposed gap fill 12/07/2026 (Sheaths & transseptal)",
+   "Note": "PROPOSED ONLY, not published. Batch approved by Jeff: Sheaths & transseptal. Of 29 missing cells, 14 have a proposed fill (A01 mapping; A03 usable length [Verify], deflection, mapping; A04 compatible ablation catheters [size statement]; A05 mapping; A07 usable length; A12 size, usable length, curve, mapping; A13 size, usable length; A17 mapping). Of 13 [PARTIAL] cells, 6 are completed (A01 ID/OD for 8.5 F models; A02 curve options; A04 outer diameter; A07 ID/OD; A07 curve sizes; A13 curve names). New sources S283-S288. No conflicts with existing values; no existing value was overwritten. Several fills rely on FDA 510(k) summaries for reprocessed versions that list the OEM item numbers (S226 Agilis NxT, S230 VIZIGO, S231 BRK, S232 NRG); the guide already links these to A01, A07, A13 and A12 on the Reprocessed devices tab."
+  },
+  {
+   "Category": "Gap \u2014 Sheaths & transseptal remaining (12/07/2026)",
+   "Note": "Still blank: A01 compatible ablation catheters (indications say only \"various cardiovascular catheters\"; no named model); A02 compatible ablation catheters (same; the Volt pairing is CE-study only); A04 curve options (only \"unidirectional deflection curve\" stated); A05 curve options (single curve, size not stated); A06 curve options (same); A08 and A09 compatible ablation catheters (only generic \"various cardiovascular catheters\"); A10 VersaCross Connect VXA-AG French size and usable length (K251325 and predicate K241720 give no dimensions; BSC order guides list other VXA kits, not VXA-AG); A13 mapping visibility (no statement found); A14 Swartz usable length and compatible ablation catheters; A15 Fast-Cath usable length (GUDID \"Length\" 60/63/81 cm varies by model and is not labeled usable) and compatible ablation catheters; A17 curve options (not stated). Still partial: A01 11 F inner vs outer; A02 outer diameter and EAM; A03 inner vs outer (GUDID gives only \"catheter shaft size\"); A04 EAM; A06 EAM; A08 EAM. No OEM/FDA source reviewed names SL-0/SL-1 curve names for Swartz."
+  },
+  {
+   "Category": "Observation 12/07/2026",
+   "Note": "Globe Introducer (A17): K250529 comparison table gives sheath outer diameter 21 F (16F ID already in row). Not added because outer diameter was not in the gap list. Abbott ordering page curl dimensions for 8.5 F Agilis NxT (small 16.8 mm, medium 22.4 mm, large 50.0 mm; S184) match K250305."
   }
  ],
  "categories": [
