@@ -20,3 +20,11 @@ git checkout e5d91bf -- build.py index.html sw.js HANDOFF.md ROLLBACK.md && git 
 git commit -qm "Rollback cross-guide layout (back to e5d91bf)" && git push -q origin main
 ```
 (If later data updates landed after v1.2, prefer `git revert <v1.2 commit>` so their data stays.)
+
+---
+
+## 2026-12-07 Privacy wording (tag v1.3) → previous v1.2 (aa03b3d)
+```bash
+cd /workspace/ep-compare && git pull -q --rebase
+git checkout aa03b3d -- index.html sw.js xg_shared.html && git commit -qm "Rollback Privacy wording to v1.2" && git push -q origin main
+```
