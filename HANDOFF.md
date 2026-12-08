@@ -48,3 +48,10 @@ The site keeps serving as-is from GitHub Pages. To maintain: clone this repo, re
 - **Rollback:** `git revert <the hide commit>` (or delete `.assetsignore`) and push; the internal files become public again on the next deploy.
 - Not covered: the legacy GitHub Pages copy (https://jeffmcd83.github.io/ep-compare/) still serves these files until Jeff unpublishes it in GitHub repo Settings → Pages.
 - **Commits:** `145ae5b` (fast-forwarded to `main`; main was `e6e6dc9` before). Verified live after Workers Builds: HANDOFF.md, ROLLBACK.md, build.py, base.css, publish.sh, tools/site_gate.py, xg_shared.html, .gitignore, wrangler.jsonc -> 404; index, data/ep.json, sw.js -> 200.
+
+## 2026-12-08 — GitHub Pages shutdown recorded (Jeff: "record the GitHub Pages shutdown in the CRM and EP `HANDOFF.md` files")
+- **What happened:** GitHub Pages was disabled for `jeffmcd83/ep-compare` via `gh api -X DELETE repos/jeffmcd83/ep-compare/pages` (HTTP 204). I did not run that command; it was done outside this run. I confirmed the result on 2026-12-08: the Pages API returns 404 (no Pages site), and https://jeffmcd83.github.io/ep-compare/ and https://jeffmcd83.github.io/ep-compare/HANDOFF.md both return 404.
+- **Live domain:** https://ep.cardiocrossreference.com is served by Cloudflare Workers static assets (200). `/HANDOFF.md` on it returns 404 because of `.assetsignore`.
+- **Branches:** no branches were deleted. `main` and `ai/*` branches are intact in git.
+- **To re-enable:** GitHub repo → Settings → Pages → Source: Deploy from a branch → `main` / `/ (root)`. Note that this would make HANDOFF.md public again on github.io.
+- HANDOFF-only change; no site or data files touched.
