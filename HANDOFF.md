@@ -7,6 +7,12 @@ Live: https://ep.cardiocrossreference.com/  ·  Written 2026-10-14
 - **Hosting:** GitHub Pages, branch `main`, folder `/`. Static files only.
 - **Offline:** `sw.js` (network-first, cache fallback; cache name = build timestamp) + `manifest.webmanifest`.
 
+## 2026-12-07 — Cross-guide layout + legal footer (Jeff)
+- **Shared block** `<!-- XG-SHARED:BEGIN v1 (2026-12-07) … XG-SHARED:END -->` is byte-identical in all five guides (CRM, EP, Coronary, Structural Heart, Endovascular). It holds: full-width layout CSS (`main` width/max-width 100%, page padding 14px, 6px at ≤700px; `body{overflow-x:hidden}`; table wrapper `.xg-tw` overflow-x auto; sticky first Attribute column; device columns min-width 240px), the legal footer ("Catalog Verified: December 2026", Terms of Use, Privacy Policy, © line, Disclaimer), and the Terms of Use / Privacy Policy `<dialog>` modals (Esc, Close button, focus returns to the link, `#terms` / `#privacy` deep links). Edit it in all five repos together (master copy: `/workspace/xguide-layout/shared/xg_shared.html`, re-inject with `/workspace/xguide-layout/reinject.py`).
+- **`FEATURES.altViews:false`** = one full-width Table view only: the View dropdown is hidden and Compact/Stacked are not reachable (old `&v=c|s` links fall back to Table); all Compact/Stacked code is kept. Flip to `true` in the source template, rebuild, release to restore the dropdown and the old phone default (Compact <600px).
+- No device data, dropdown options or filter logic changed.
+- EP: the shared block lives in `xg_shared.html` (repo root); `build.py` reads it into `XG_BLOCK` and puts it inside `<footer>` after the "Public sources only … Updated" stamp. Flag `const FEATURES={altViews:false};` is at the top of `SBS_JS` in `build.py` (line 327; built `index.html` line 333). Comparison table wrapper `.wrap.xg-tw#sbsw`. Hosting is Cloudflare (ep.cardiocrossreference.com) auto-deploying from `main`.
+
 ## Data rules
 Verified sources only, naming the exact model/catalog number; every value links to its source; blanks stay blank; conflicts are logged, never overwritten. See STANDING_DECISIONS.md.
 

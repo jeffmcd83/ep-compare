@@ -318,15 +318,17 @@ SBS_DEFAULT = [i for i in ('D01', 'D05', 'D10', 'D16') if any(x['id'] == i for x
 SBS_DATA = json.dumps({'rows': sbs_rows, 'sec': SBS_SEC, 'src': SBS_SRC, 'def': SBS_DEFAULT}, ensure_ascii=False).replace('</', '<\\/')
 
 SBS_HTML = """<div id="sbs" class="vtable"><div id="mini" aria-hidden="true"><div class="mi"></div></div><div id="dots" aria-label="Columns"></div>
-<div class="wrap" id="sbsw"><table><thead><tr id="hd"></tr></thead><tbody id="bd"><tr><td class="ld">Loading…</td></tr></tbody></table></div>
+<div class="wrap xg-tw" id="sbsw"><table><thead><tr id="hd"></tr></thead><tbody id="bd"><tr><td class="ld">Loading…</td></tr></tbody></table></div>
 <p class="lg2"><mark class="gp">[GAP]</mark> not found in an authoritative source (no value inferred) · <span class="cfb">⚠ conflict</span> sources disagree; both values shown · S-numbers link to the source.</p></div>
 <div id="sbsfdbg"></div><aside id="sbsfd" aria-label="Family"><div id="sbsfdh"><b></b><button type="button" id="sbsfdx">Close</button></div><div id="sbsfdb"></div></aside>"""
 
 SBS_JS = r"""<script>
+// FEATURES.altViews:false = one full-width Table view only (Compact/Stacked hidden, code kept). Flip to true to restore the View dropdown.
+const FEATURES={altViews:false};
 (function(){
 const S=__SBS_DATA__,R=S.rows,N=4,Q=s=>document.querySelector(s),esc=s=>String(s==null?'':s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 const byId=id=>R.find(r=>r.id===id)||null;
-let sel=Array.from({length:N},(_,i)=>byId(S.def[i])),view=innerWidth<600?'compact':'table',viewX=false;
+let sel=Array.from({length:N},(_,i)=>byId(S.def[i])),view=(FEATURES.altViews&&innerWidth<600)?'compact':'table',viewX=false;
 let closed={};try{closed=JSON.parse(localStorage.getItem('ep-sbs-closed')||'{}')}catch(_){}
 const saveClosed=()=>{try{localStorage.setItem('ep-sbs-closed',JSON.stringify(closed))}catch(_){}};
 const ABR=[[/^Product.*/,'Product'],[/^US status.*/,'US status'],[/Catheter design.*/,'Design'],[/French size.*/,'French'],[/Usable.*/,'Length'],[/Electrode count.*/,'Electrodes'],[/Tip \/.*/,'Tip size'],[/Contact force.*/,'Contact force'],[/Mapping system.*/,'Mapping'],[/Required generator.*/,'Generator'],[/FDA-approved indications.*/,'Indications'],[/FDA approval date.*/,'Approved'],[/PMA number.*/,'PMA #'],[/Notable recalls.*/,'Recalls'],[/Notes \/ gaps.*/,'Notes'],[/^Sources: recalls.*/,'Src: recalls'],[/^Sources: (\w+).*/,'Src: $1']];
@@ -366,20 +368,22 @@ function dotSync(){const w=Q('#sbsw'),hd=Q('#hd');if(view!=='compact'||!hd.child
 function miniDraw(){const m=Q('#mini');if(!m)return;m.querySelector('.mi').innerHTML='<div class="ma"></div>'+sel.map((r,i)=>`<div class="mc" data-s="${i}"><b>${r?esc(r.ms):'—'}</b>${r?esc(r.title):'—'}</div>`).join('');miniVis()}
 function miniVis(){const m=Q('#mini');if(!m)return;const hd=Q('#hd'),r=hd.getBoundingClientRect(),off=topOff(),cmpv=Q('#cmp').classList.contains('on');m.classList.toggle('on',view==='compact'&&cmpv&&r.bottom<off+40&&Q('#sbsw').getBoundingClientRect().bottom>off+80);if(m.classList.contains('on')){const w=Q('#sbsw').getBoundingClientRect();m.style.top=off+'px';m.style.left=w.left+'px';m.style.width=w.width+'px'}}
 Q('#sbsw').addEventListener('scroll',dotSync,{passive:true});window.addEventListener('scroll',miniVis,{passive:true});
-window.addEventListener('resize',()=>{if(!viewX){const v=innerWidth<600?'compact':'table';if(v!==view){view=v;applyView()}}miniVis()});
+window.addEventListener('resize',()=>{if(!viewX){const v=(FEATURES.altViews&&innerWidth<600)?'compact':'table';if(v!==view){view=v;applyView()}}miniVis()});
 function hashStr(){return 'm='+sel.map(r=>r?r.id:'').join(',')+(viewX?'&v='+view[0]:'')}
 function setHash(){try{history.replaceState(null,'','#'+hashStr())}catch(_){}}
-function fromHash(){const p=new URLSearchParams(location.hash.slice(1));if(p.has('v')){const m={t:'table',c:'compact',s:'stacked'}[p.get('v')];if(m){view=m;viewX=true}}
+function fromHash(){const p=new URLSearchParams(location.hash.slice(1));if(p.has('v')&&FEATURES.altViews){const m={t:'table',c:'compact',s:'stacked'}[p.get('v')];if(m){view=m;viewX=true}}
  if(p.has('m')){const ms=p.get('m').split(',');sel=Array.from({length:N},(_,i)=>byId(ms[i]||''))}}
 function refresh(){header();table();setHash();miniDraw();drawDots()}
 Q('#view').onchange=e=>{view=e.target.value;viewX=true;applyView();setHash()};
-document.querySelectorAll('nav.tabs button').forEach(b=>b.addEventListener('click',()=>{Q('#view').hidden=b.dataset.t!=='cmp';miniVis()}));
+document.querySelectorAll('nav.tabs button').forEach(b=>b.addEventListener('click',()=>{Q('#view').hidden=b.dataset.t!=='cmp'||!FEATURES.altViews;miniVis()}));
 window.sbsFilter=header;
-fromHash();applyView();refresh();
+Q('#view').hidden=!FEATURES.altViews;fromHash();applyView();refresh();
 })();
 </script>""".replace('__SBS_DATA__', SBS_DATA)
 
 crm = open(os.path.join(OUT, 'base.css')).read()
+# Shared cross-guide legal footer + Terms/Privacy modals + full-width layout CSS (identical on all five guides)
+XG_BLOCK = open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'xg_shared.html')).read().strip()
 page = f'''<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{TITLE}</title><link rel="canonical" href="{SELF_URL}"><meta property="og:url" content="{SELF_URL}"><link rel="icon" href="favicon.svg" type="image/svg+xml"><link rel="manifest" href="manifest.webmanifest"><meta name="theme-color" content="#111827"><meta name="color-scheme" content="light">
 <style>{crm}#pst tr.stk td{{background:#1F3864;color:#fff;font-weight:700;letter-spacing:.01em;padding:.65rem .8rem}}#pst td.lab,#act td.lab{{background:#e8f5e9}}#pst td.typ{{background:#fff8e1}}#pst td.opt{{background:#e3f2fd}}.stb{{display:inline-block;padding:.1rem .45rem;border-radius:999px;font-size:.85em;font-weight:600}}.stb.lab{{background:#c8e6c9;color:#1b5e20}}.stb.typ{{background:#ffe082;color:#5d4037}}.stb.opt{{background:#bbdefb;color:#0d47a1}}</style></head><body>
@@ -412,7 +416,7 @@ page = f'''<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name
 <section id="nus" class="pane"><div class="nc"><p>Not FDA approved as of the data date; listed for awareness only.</p></div><div class="wrap"><table id="nt"><thead><tr>{nuh}</tr></thead><tbody>{nu}</tbody></table></div></section>
 <section id="nts" class="pane">{nt}</section>
 <section id="src" class="pane"><div class="wrap rwrap"><table id="st"><thead><tr><th>ID</th><th>Title</th><th>URL</th><th>Type</th><th>Rows</th><th>Accessed</th></tr></thead><tbody>{sr}</tbody></table></div></section>
-</main><footer>Public sources only (FDA SSED/PMA/recall databases, manufacturer spec sheets). Not medical advice; verify against current IFU. Updated {updated}.</footer>
+</main><footer>Public sources only (FDA SSED/PMA/recall databases, manufacturer spec sheets). Not medical advice; verify against current IFU. Updated {updated}.{XG_BLOCK}</footer>
 <script>
 const $=s=>document.querySelector(s),rs=[...document.querySelectorAll('#rt tbody tr')];
 const CATREE={CATREE};
