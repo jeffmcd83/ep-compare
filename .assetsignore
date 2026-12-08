@@ -1,0 +1,23 @@
+# Cloudflare Workers static assets: files listed here are NOT uploaded/served (they stay in git).
+# Jeff 2026-12-08 ("Push live ... hiding the internal ... files ... from public access on cardiocrossreference.com (and its subdomains)").
+# Do NOT add anything the UI needs (index.html, data/ep.json, sw.js, manifest.webmanifest, favicon.svg).
+HANDOFF.md
+ROLLBACK.md
+build.py
+base.css
+xg_shared.html
+publish.sh
+tools/
+.gitignore
+.nojekyll
+wrangler.jsonc
+wrangler.json
+wrangler.toml
+.dev.vars*
+.env*
+__pycache__/
+*.pyc
+*.py
+*.sh
+*.yaml
+*.yml
