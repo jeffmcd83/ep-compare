@@ -295,7 +295,7 @@
    "Source IDs - specs": "S40, S297",
    "Source IDs - regulatory": "S39, S41",
    "Source IDs - recalls/safety": "S73",
-   "Source URLs (all for this row)": "[S40] https://www.accessdata.fda.gov/cdrh_docs/pdf3/P030031S141D.pdf\n[S39] https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpma/pma.cfm?id=P030031S141\n[S41] https://www.jnj.com/media-center/press-releases/johnson-johnson-announces-FDA-approval-for-the-Dual-Energy-Thermocool-Smarttouch-SF-platform\n[S73] https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfRES/res.cfm?start_search=1&pnumber=P230017\n[S297] cardio-sources library (Jeff Drive upload 2026-12-15), no public URL in SEED_MAP: ep/biosense-webster/biosense-webster_carto-3-destsf_ifu_UG-5445-01852H_01A_US.pdf",
+   "Source URLs (all for this row)": "[S40] https://www.accessdata.fda.gov/cdrh_docs/pdf3/P030031S141D.pdf\n[S39] https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpma/pma.cfm?id=P030031S141\n[S41] https://www.jnj.com/media-center/press-releases/johnson-johnson-announces-FDA-approval-for-the-Dual-Energy-Thermocool-Smarttouch-SF-platform\n[S73] https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfRES/res.cfm?start_search=1&pnumber=P230017\n[S297] https://www.e-ifu.com/shared-document/103803/1/0/shared?langcode=en&country=7511",
    "Notes / gaps for this row": "Persistent AF approved for RF only, not PF."
   },
   {
@@ -538,7 +538,7 @@
    "Source IDs - specs": "S85, S81, S298",
    "Source IDs - regulatory": "S81, S82, S83, S84",
    "Source IDs - recalls/safety": null,
-   "Source URLs (all for this row)": "[S85] https://www.jnjmedtech.com/en-AU/product/thermocool-smarttouch-catheter\n[S81] https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpma/pma.cfm?id=P030031S053\n[S82] https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpma/pma.cfm?id=P030031S095\n[S83] https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpma/pma.cfm?id=P030031S122\n[S84] https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpma/pma.cfm?id=P030031S126\n[S298] cardio-sources library (Jeff Drive upload 2026-12-15), no public URL in SEED_MAP: ep/biosense-webster/biosense-webster_thermocool-smarttouch_ifu_M-5276-693M_US.pdf",
+   "Source URLs (all for this row)": "[S85] https://www.jnjmedtech.com/en-AU/product/thermocool-smarttouch-catheter\n[S81] https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpma/pma.cfm?id=P030031S053\n[S82] https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpma/pma.cfm?id=P030031S095\n[S83] https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpma/pma.cfm?id=P030031S122\n[S84] https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpma/pma.cfm?id=P030031S126\n[S298] https://www.e-ifu.com/shared-document/1561/2/0/shared?langcode=en&country=7511",
    "Notes / gaps for this row": "Added 10/26/2026 (RF batch). Dimensions from J&J Australia product page (AU ordering numbers; no US spec table found; J&J US page 403/redirects to SF). FDA SSED/IFU for S053 and S126 not posted (404). Confirm US model numbers, sheath size and S126 indication with US IFU."
   },
   {
@@ -619,7 +619,7 @@
    "Source IDs - specs": "S97, S100, S292",
    "Source IDs - regulatory": "S98, S99, S100, S97",
    "Source IDs - recalls/safety": null,
-   "Source URLs (all for this row)": "[S97] https://www.accessdata.fda.gov/cdrh_docs/pdf2/P020045S073B.pdf\n[S100] https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpma/pma.cfm?id=P020045S113\n[S98] https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpma/pma.cfm?id=P020045S073\n[S99] https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpma/pma.cfm?id=P020045S098\n[S292] cardio-sources library (Jeff Drive upload 2026-12-15), no public URL in SEED_MAP: ep/medtronic/medtronic_freezor-xtra_manual_M014705C001B_US.pdf",
+   "Source URLs (all for this row)": "[S97] https://www.accessdata.fda.gov/cdrh_docs/pdf2/P020045S073B.pdf\n[S100] https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpma/pma.cfm?id=P020045S113\n[S98] https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpma/pma.cfm?id=P020045S073\n[S99] https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpma/pma.cfm?id=P020045S098\n[S292] Manufacturer IFU, not publicly posted",
    "Notes / gaps for this row": "Added 10/26/2026 (focal cryo, AVNRT). SSED says marketed in US since 2004 for minimally invasive cardiac surgery. Model numbers from FDA S113 (04/23/2026). Medtronic US product page blocked to scripted fetch; length, spacing and sheath still gaps."
   }
  ],
@@ -689,7 +689,7 @@
    "PMA number (supplement)": "P230030 (original); S003; S012",
    "FDA approval date": "01/30/2024 (original)",
    "Source IDs": "S17, S18, S21, S26, S19, S22, S300",
-   "Source URLs (all for this row)": "[S17] https://www.accessdata.fda.gov/cdrh_docs/pdf23/P230030B.pdf\n[S18] https://www.bostonscientific.com/content/dam/bostonscientific/ep/farapulse/farapulse-spec-sheet.pdf\n[S21] https://www.accessdata.fda.gov/cdrh_docs/pdf23/P230030S012B.pdf\n[S26] https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpma/pma.cfm?id=P230030\n[S19] https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpma/pma.cfm?id=P230030S003\n[S22] https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpma/pma.cfm?id=P230030S012\n[S300] cardio-sources library (Jeff Drive upload 2026-12-15), no public URL in SEED_MAP: ep/boston-scientific/boston-scientific_farastar-pfa-generator-1-5_ifu_51967769-01A_US.pdf",
+   "Source URLs (all for this row)": "[S17] https://www.accessdata.fda.gov/cdrh_docs/pdf23/P230030B.pdf\n[S18] https://www.bostonscientific.com/content/dam/bostonscientific/ep/farapulse/farapulse-spec-sheet.pdf\n[S21] https://www.accessdata.fda.gov/cdrh_docs/pdf23/P230030S012B.pdf\n[S26] https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpma/pma.cfm?id=P230030\n[S19] https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpma/pma.cfm?id=P230030S003\n[S22] https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpma/pma.cfm?id=P230030S012\n[S300] Manufacturer IFU, not publicly posted",
    "Notes / gaps for this row": null
   },
   {
@@ -740,7 +740,7 @@
    "PMA number (supplement)": "P990071/S051; P030031/S122; P210027 (original); P210027/S001",
    "FDA approval date": "03/08/2022 (S051/S122); 11/23/2022 (P210027); 02/24/2023 (S001)",
    "Source IDs": "S47, S48, S83, S103, S104, S105, S299",
-   "Source URLs (all for this row)": "[S47] https://www.accessdata.fda.gov/cdrh_docs/pdf21/P210027B.pdf\n[S48] https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpma/pma.cfm?id=P210027\n[S83] https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpma/pma.cfm?id=P030031S122\n[S103] https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpma/pma.cfm?id=P990071S051\n[S104] https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpma/pma.cfm?id=P210027S001\n[S105] https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpma/pma.cfm?id=P990071S037\n[S299] cardio-sources library (Jeff Drive upload 2026-12-15), no public URL in SEED_MAP: ep/biosense-webster/biosense-webster_ablation-catheter-compatibility-matrix_reference_M-5276-1066_US.pdf",
+   "Source URLs (all for this row)": "[S47] https://www.accessdata.fda.gov/cdrh_docs/pdf21/P210027B.pdf\n[S48] https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpma/pma.cfm?id=P210027\n[S83] https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpma/pma.cfm?id=P030031S122\n[S103] https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpma/pma.cfm?id=P990071S051\n[S104] https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpma/pma.cfm?id=P210027S001\n[S105] https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpma/pma.cfm?id=P990071S037\n[S299] https://www.e-ifu.com/shared-document/9815/3/0/shared?langcode=en&country=7511",
    "Notes / gaps for this row": null
   },
   {
@@ -757,7 +757,7 @@
    "PMA number (supplement)": "P990071 (original); S027; S033",
    "FDA approval date": "05/31/2000 (Stockert 70); 07/02/2014 (renamed SmartAblate, S027); 08/04/2016 (S033)",
    "Source IDs": "S106, S107, S108, S82, S299",
-   "Source URLs (all for this row)": "[S106] https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpma/pma.cfm?id=P990071\n[S107] https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpma/pma.cfm?id=P990071S027\n[S108] https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpma/pma.cfm?id=P990071S033\n[S82] https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpma/pma.cfm?id=P030031S095\n[S299] cardio-sources library (Jeff Drive upload 2026-12-15), no public URL in SEED_MAP: ep/biosense-webster/biosense-webster_ablation-catheter-compatibility-matrix_reference_M-5276-1066_US.pdf",
+   "Source URLs (all for this row)": "[S106] https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpma/pma.cfm?id=P990071\n[S107] https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpma/pma.cfm?id=P990071S027\n[S108] https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpma/pma.cfm?id=P990071S033\n[S82] https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpma/pma.cfm?id=P030031S095\n[S299] https://www.e-ifu.com/shared-document/9815/3/0/shared?langcode=en&country=7511",
    "Notes / gaps for this row": null
   },
   {
@@ -896,7 +896,7 @@
    "FDA 510(k)/PMA number": "K254085 (V9.0); K252972 (V8.4)",
    "FDA clearance date": "01/18/2026 (V9.0); 02/20/2026 (V8.4)",
    "Source IDs": "S118, S119, S33, S47, S40, S42, S81, S159, S160, S161, S163, S299",
-   "Source URLs (all for this row)": "[S118] https://www.accessdata.fda.gov/cdrh_docs/pdf25/K254085.pdf\n[S119] https://www.accessdata.fda.gov/cdrh_docs/pdf25/K252972.pdf\n[S33] https://www.accessdata.fda.gov/cdrh_docs/pdf24/P240006B.pdf\n[S47] https://www.accessdata.fda.gov/cdrh_docs/pdf21/P210027B.pdf\n[S40] https://www.accessdata.fda.gov/cdrh_docs/pdf3/P030031S141D.pdf\n[S42] https://www.jnjmedtech.com/en-US/products/cardiovascular/thermocool-smarttouch-sf-catheter/\n[S81] https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpma/pma.cfm?id=P030031S053\n[S159] https://www.accessdata.fda.gov/cdrh_docs/pdf23/K231312.pdf\n[S160] https://www.accessdata.fda.gov/cdrh_docs/pdf20/K201750.pdf\n[S161] https://www.accessdata.fda.gov/cdrh_docs/pdf19/K193237.pdf\n[S163] https://www.accessdata.fda.gov/cdrh_docs/pdf13/K130602.pdf\n[S299] cardio-sources library (Jeff Drive upload 2026-12-15), no public URL in SEED_MAP: ep/biosense-webster/biosense-webster_ablation-catheter-compatibility-matrix_reference_M-5276-1066_US.pdf",
+   "Source URLs (all for this row)": "[S118] https://www.accessdata.fda.gov/cdrh_docs/pdf25/K254085.pdf\n[S119] https://www.accessdata.fda.gov/cdrh_docs/pdf25/K252972.pdf\n[S33] https://www.accessdata.fda.gov/cdrh_docs/pdf24/P240006B.pdf\n[S47] https://www.accessdata.fda.gov/cdrh_docs/pdf21/P210027B.pdf\n[S40] https://www.accessdata.fda.gov/cdrh_docs/pdf3/P030031S141D.pdf\n[S42] https://www.jnjmedtech.com/en-US/products/cardiovascular/thermocool-smarttouch-sf-catheter/\n[S81] https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpma/pma.cfm?id=P030031S053\n[S159] https://www.accessdata.fda.gov/cdrh_docs/pdf23/K231312.pdf\n[S160] https://www.accessdata.fda.gov/cdrh_docs/pdf20/K201750.pdf\n[S161] https://www.accessdata.fda.gov/cdrh_docs/pdf19/K193237.pdf\n[S163] https://www.accessdata.fda.gov/cdrh_docs/pdf13/K130602.pdf\n[S299] https://www.e-ifu.com/shared-document/9815/3/0/shared?langcode=en&country=7511",
    "Notes / gaps for this row": null
   },
   {
@@ -1081,7 +1081,7 @@
    "FDA 510(k)/PMA number": "K232321",
    "FDA clearance date": "10/31/2023",
    "Source IDs": "S141, S142, S01, S02, S12, S13, S283, S284, S293, S294",
-   "Source URLs (all for this row)": "[S141] https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K232321\n[S142] https://www.accessdata.fda.gov/cdrh_docs/pdf23/K233691.pdf\n[S01] https://www.accessdata.fda.gov/cdrh_docs/pdf23/P230017B.pdf\n[S02] https://www.medtronic.com/content/dam/medtronic-wide/public/united-states/products/surgical-energy/ablation/cas-pulseselect-catheter-components-spec-sheet.pdf\n[S12] https://www.medtronic.com/en-us/healthcare-professionals/products/surgical-energy/ablation/cryoablation/catheters/arctic-front-advance-pro-cardiac-cryoablation-catheter.html\n[S13] https://www.accessdata.fda.gov/cdrh_docs/pdf10/P100010S098B.pdf\n[S283] https://accessgudid.nlm.nih.gov/devices/00763000659080\n[S284] https://www.medtronic.com/en-us/healthcare-professionals/products/surgical-energy/ablation/cryoablation/steerable-sheaths/flexcath-contour-steerable-sheath.html\n[S293] cardio-sources library (Jeff Drive upload 2026-12-15), no public URL in SEED_MAP: ep/medtronic/medtronic_flexcath-contour-10f_manual_M033684C001_Rev_B_US.pdf\n[S294] cardio-sources library (Jeff Drive upload 2026-12-15), no public URL in SEED_MAP: ep/medtronic/medtronic_flexcath-contour-12f_manual_M987301A001_Rev_B_US.pdf",
+   "Source URLs (all for this row)": "[S141] https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K232321\n[S142] https://www.accessdata.fda.gov/cdrh_docs/pdf23/K233691.pdf\n[S01] https://www.accessdata.fda.gov/cdrh_docs/pdf23/P230017B.pdf\n[S02] https://www.medtronic.com/content/dam/medtronic-wide/public/united-states/products/surgical-energy/ablation/cas-pulseselect-catheter-components-spec-sheet.pdf\n[S12] https://www.medtronic.com/en-us/healthcare-professionals/products/surgical-energy/ablation/cryoablation/catheters/arctic-front-advance-pro-cardiac-cryoablation-catheter.html\n[S13] https://www.accessdata.fda.gov/cdrh_docs/pdf10/P100010S098B.pdf\n[S283] https://accessgudid.nlm.nih.gov/devices/00763000659080\n[S284] https://www.medtronic.com/en-us/healthcare-professionals/products/surgical-energy/ablation/cryoablation/steerable-sheaths/flexcath-contour-steerable-sheath.html\n[S293] Manufacturer IFU, not publicly posted\n[S294] Manufacturer IFU, not publicly posted",
    "Notes / gaps for this row": "510(k) summary PDF for K232321 not posted; specs from the FlexCath Cross summary (S142)."
   },
   {
@@ -1368,7 +1368,7 @@
    "FDA 510(k)/PMA number": "K201750; K231312",
    "FDA clearance date": "08/06/2020; 07/10/2023 (latest)",
    "Source IDs": "S160, S159, S281, S290",
-   "Source URLs (all for this row)": "[S160] https://www.accessdata.fda.gov/cdrh_docs/pdf20/K201750.pdf\n[S159] https://www.accessdata.fda.gov/cdrh_docs/pdf23/K231312.pdf\n[S281] https://www.accessdata.fda.gov/cdrh_docs/pdf19/K190785.pdf\n[S290] cardio-sources library (Jeff Drive upload 2026-12-15), no public URL in SEED_MAP: ep/biosense-webster/biosense-webster_pentaray-nav-eco_ifu_M-5276-1048_US.pdf",
+   "Source URLs (all for this row)": "[S160] https://www.accessdata.fda.gov/cdrh_docs/pdf20/K201750.pdf\n[S159] https://www.accessdata.fda.gov/cdrh_docs/pdf23/K231312.pdf\n[S281] https://www.accessdata.fda.gov/cdrh_docs/pdf19/K190785.pdf\n[S290] https://www.e-ifu.com/shared-document/4809/3/1/shared?langcode=en&country=7511",
    "Notes / gaps for this row": "Earlier PENTARAY NAV 510(k)s (K120425, K123837) were not reviewed. French size/length/spacing from FDA K190785 (S281) cover D128207/08/10/11 only; D-1282-09-S and -12-S not confirmed."
   },
   {
@@ -1387,7 +1387,7 @@
    "FDA 510(k)/PMA number": "K193237",
    "FDA clearance date": "07/31/2020",
    "Source IDs": "S161, S291, S301",
-   "Source URLs (all for this row)": "[S161] https://www.accessdata.fda.gov/cdrh_docs/pdf19/K193237.pdf\n[S291] cardio-sources library (Jeff Drive upload 2026-12-15), no public URL in SEED_MAP: ep/biosense-webster/biosense-webster_octaray_ifu_M-5276-1116_US.pdf\n[S301] cardio-sources library (Jeff Drive upload 2026-12-15), no public URL in SEED_MAP: ep/biosense-webster/biosense-webster_carto-3-system_ifu_UG-5400-00852H_03A_US.pdf",
+   "Source URLs (all for this row)": "[S161] https://www.accessdata.fda.gov/cdrh_docs/pdf19/K193237.pdf\n[S291] https://www.e-ifu.com/shared-document/6011/5/1/shared?langcode=en&country=7511\n[S301] https://www.e-ifu.com/shared-document/153899/1/1/shared?langcode=en&country=7511",
    "Notes / gaps for this row": null
   },
   {
@@ -1691,7 +1691,7 @@
    "FDA 510(k)/PMA number": "K223766; K241540",
    "FDA clearance date": "02/16/2023; 06/28/2024",
    "Source IDs": "S173, S174, S119, S295",
-   "Source URLs (all for this row)": "[S173] https://www.accessdata.fda.gov/cdrh_docs/pdf22/K223766.pdf\n[S174] https://www.accessdata.fda.gov/cdrh_docs/pdf24/K241540.pdf\n[S119] https://www.accessdata.fda.gov/cdrh_docs/pdf25/K252972.pdf\n[S295] cardio-sources library (Jeff Drive upload 2026-12-15), no public URL in SEED_MAP: ep/biosense-webster/biosense-webster_nuvision-nav-ultrasound-catheter_ifu_EML-1426-01_US.pdf",
+   "Source URLs (all for this row)": "[S173] https://www.accessdata.fda.gov/cdrh_docs/pdf22/K223766.pdf\n[S174] https://www.accessdata.fda.gov/cdrh_docs/pdf24/K241540.pdf\n[S119] https://www.accessdata.fda.gov/cdrh_docs/pdf25/K252972.pdf\n[S295] https://www.e-ifu.com/shared-document/13891/2/0/shared?langcode=en&country=7511",
    "Notes / gaps for this row": null
   },
   {
@@ -1710,7 +1710,7 @@
    "FDA 510(k)/PMA number": "K241540 (original K201775)",
    "FDA clearance date": "06/28/2024; 03/05/2021 (original)",
    "Source IDs": "S174, S173, S296, S302",
-   "Source URLs (all for this row)": "[S174] https://www.accessdata.fda.gov/cdrh_docs/pdf24/K241540.pdf\n[S173] https://www.accessdata.fda.gov/cdrh_docs/pdf22/K223766.pdf\n[S296] cardio-sources library (Jeff Drive upload 2026-12-15), no public URL in SEED_MAP: ep/biosense-webster/biosense-webster_nuvision-ultrasound-catheter_ifu_EML-1423-01_US.pdf\n[S302] cardio-sources library (Jeff Drive upload 2026-12-15), no public URL in SEED_MAP: ep/biosense-webster/biosense-webster_nuvision-ultrasound-catheter_ifu_M-5276-1106_US.pdf",
+   "Source URLs (all for this row)": "[S174] https://www.accessdata.fda.gov/cdrh_docs/pdf24/K241540.pdf\n[S173] https://www.accessdata.fda.gov/cdrh_docs/pdf22/K223766.pdf\n[S296] https://www.e-ifu.com/shared-document/23880/2/0/shared?langcode=en&country=7511\n[S302] https://www.e-ifu.com/shared-document/14779/2/1/shared?langcode=en&country=7511",
    "Notes / gaps for this row": null
   },
   {
@@ -12032,7 +12032,7 @@
   {
    "Source ID": "S290",
    "Title / description": "Biosense Webster US IFU, PENTARAY NAV eco High Density Mapping Catheter (M-5276-1048E): device description and directions, thumb-knob deflection (pp. 4, 6)",
-   "URL": "cardio-sources library (Jeff Drive upload 2026-12-15), no public URL in SEED_MAP: ep/biosense-webster/biosense-webster_pentaray-nav-eco_ifu_M-5276-1048_US.pdf",
+   "URL": "https://www.e-ifu.com/shared-document/4809/3/1/shared?langcode=en&country=7511",
    "Source type": "OEM IFU (US)",
    "Used for device rows": "X01",
    "Accessed": "12/16/2026"
@@ -12040,31 +12040,31 @@
   {
    "Source ID": "S291",
    "Title / description": "Biosense Webster US IFU, OCTARAY Mapping Catheter with TRUEref Technology (M-5276-1116B): Figures 2-4 captions with model numbers, curve, 48 P and spacing configurations (pp. 7-8); device description, thumb-knob deflection, 8.5 F guiding sheath, 2 F spines (p. 4)",
-   "URL": "cardio-sources library (Jeff Drive upload 2026-12-15), no public URL in SEED_MAP: ep/biosense-webster/biosense-webster_octaray_ifu_M-5276-1116_US.pdf",
+   "URL": "https://www.e-ifu.com/shared-document/6011/5/1/shared?langcode=en&country=7511",
    "Source type": "OEM IFU (US)",
    "Used for device rows": "X02",
    "Accessed": "12/16/2026"
   },
   {
    "Source ID": "S292",
-   "Title / description": "Medtronic US technical manual, Freezor Xtra 217F1, 217F3, 217F5 Cardiac Cryoablation Catheter (M014705C001B): specifications table (effective catheter length 108 cm, shaft OD 7 Fr, 4 electrodes, spacing 2.5/5.0/2.5 mm, 8 Fr minimum introducer sheath) and access step (p. 6)",
-   "URL": "cardio-sources library (Jeff Drive upload 2026-12-15), no public URL in SEED_MAP: ep/medtronic/medtronic_freezor-xtra_manual_M014705C001B_US.pdf",
+   "Title / description": "Medtronic US technical manual, Freezor Xtra 217F1, 217F3, 217F5 Cardiac Cryoablation Catheter (M014705C001B): specifications table (effective catheter length 108 cm, shaft OD 7 Fr, 4 electrodes, spacing 2.5/5.0/2.5 mm, 8 Fr minimum introducer sheath) and access step (p. 6) [Manufacturer IFU, not publicly posted]",
+   "URL": null,
    "Source type": "OEM technical manual (US)",
    "Used for device rows": "D23",
    "Accessed": "12/16/2026"
   },
   {
    "Source ID": "S293",
-   "Title / description": "Medtronic US manual, FlexCath Contour Steerable Sheath 10FCC13, 10FCC20 (M033684C001 Rev B): model table, 10 Fr inner / 14 Fr outer diameter, 65.5 cm usable length; catheter sizes 7 Fr to 9.5 Fr (p. 5)",
-   "URL": "cardio-sources library (Jeff Drive upload 2026-12-15), no public URL in SEED_MAP: ep/medtronic/medtronic_flexcath-contour-10f_manual_M033684C001_Rev_B_US.pdf",
+   "Title / description": "Medtronic US manual, FlexCath Contour Steerable Sheath 10FCC13, 10FCC20 (M033684C001 Rev B): model table, 10 Fr inner / 14 Fr outer diameter, 65.5 cm usable length; catheter sizes 7 Fr to 9.5 Fr (p. 5) [Manufacturer IFU, not publicly posted]",
+   "URL": null,
    "Source type": "OEM manual (US)",
    "Used for device rows": "A03",
    "Accessed": "12/16/2026"
   },
   {
    "Source ID": "S294",
-   "Title / description": "Medtronic US manual, FlexCath Contour Steerable Sheath 12FCC13, 12FCC20 (M987301A001 Rev B): model table, 12 Fr inner / 16 Fr outer diameter, 65.5 cm usable length; catheter sizes 7 Fr to 10.5 Fr (p. 5)",
-   "URL": "cardio-sources library (Jeff Drive upload 2026-12-15), no public URL in SEED_MAP: ep/medtronic/medtronic_flexcath-contour-12f_manual_M987301A001_Rev_B_US.pdf",
+   "Title / description": "Medtronic US manual, FlexCath Contour Steerable Sheath 12FCC13, 12FCC20 (M987301A001 Rev B): model table, 12 Fr inner / 16 Fr outer diameter, 65.5 cm usable length; catheter sizes 7 Fr to 10.5 Fr (p. 5) [Manufacturer IFU, not publicly posted]",
+   "URL": null,
    "Source type": "OEM manual (US)",
    "Used for device rows": "A03",
    "Accessed": "12/16/2026"
@@ -12072,7 +12072,7 @@
   {
    "Source ID": "S295",
    "Title / description": "Biosense Webster US IFU, NUVISION NAV Ultrasound Catheter (EML-1426-01): deflection 120\u00ba positive / 30\u00ba negative (p. 6); validated CARTO 3 versions 7.4 or 8.1 (pp. 4-5)",
-   "URL": "cardio-sources library (Jeff Drive upload 2026-12-15), no public URL in SEED_MAP: ep/biosense-webster/biosense-webster_nuvision-nav-ultrasound-catheter_ifu_EML-1426-01_US.pdf",
+   "URL": "https://www.e-ifu.com/shared-document/13891/2/0/shared?langcode=en&country=7511",
    "Source type": "OEM IFU (US)",
    "Used for device rows": "X18",
    "Accessed": "12/16/2026"
@@ -12080,7 +12080,7 @@
   {
    "Source ID": "S296",
    "Title / description": "Biosense Webster US IFU, NUVISION Ultrasound Catheter (EML-1423-01): deflection up to 120\u00ba positive / 30\u00ba negative (p. 6)",
-   "URL": "cardio-sources library (Jeff Drive upload 2026-12-15), no public URL in SEED_MAP: ep/biosense-webster/biosense-webster_nuvision-ultrasound-catheter_ifu_EML-1423-01_US.pdf",
+   "URL": "https://www.e-ifu.com/shared-document/23880/2/0/shared?langcode=en&country=7511",
    "Source type": "OEM IFU (US)",
    "Used for device rows": "X19",
    "Accessed": "12/16/2026"
@@ -12088,15 +12088,15 @@
   {
    "Source ID": "S297",
    "Title / description": "Biosense Webster US IFU, CARTO 3 System Support for DE STSF Catheter, V8.5.2 (UG-5445-01852H 01A): DE STSF electrode description, 1 ablating electrode, 4 ECG electrodes near the tip, 2 ACL-only shaft electrodes (p. 6)",
-   "URL": "cardio-sources library (Jeff Drive upload 2026-12-15), no public URL in SEED_MAP: ep/biosense-webster/biosense-webster_carto-3-destsf_ifu_UG-5445-01852H_01A_US.pdf",
+   "URL": "https://www.e-ifu.com/shared-document/103803/1/0/shared?langcode=en&country=7511",
    "Source type": "OEM IFU (US)",
    "Used for device rows": "D11",
    "Accessed": "12/16/2026"
   },
   {
    "Source ID": "S298",
-   "Title / description": "Biosense Webster US IFU, THERMOCOOL SMARTTOUCH Uni-Directional Navigation Catheter (M-5276-693M): 7.5 F shaft with 8 F ring electrodes (p. 5); sheath < 8.5 F contraindicated, irrigation 2 ml/min continuous, 17 ml/min (\u226430 W) or 30 ml/min (31-50 W) (p. 56); six irrigation holes (p. 58)",
-   "URL": "cardio-sources library (Jeff Drive upload 2026-12-15), no public URL in SEED_MAP: ep/biosense-webster/biosense-webster_thermocool-smarttouch_ifu_M-5276-693M_US.pdf",
+   "Title / description": "Biosense Webster US IFU, THERMOCOOL SMARTTOUCH Uni-Directional Navigation Catheter (M-5276-693M): 7.5 F shaft with 8 F ring electrodes (p. 5); sheath < 8.5 F contraindicated, irrigation 2 ml/min continuous, 17 ml/min (\u226430 W) or 30 ml/min (31-50 W) (p. 56); six irrigation holes (p. 58) [Public link: J&J e-IFU copy is newer revision M-5276-693N; cited facts (7.5 F shaft/8 F rings, sheath < 8.5 F contraindicated, 2/17/30 ml/min irrigation, six irrigation holes) re-checked and unchanged in rev N]",
+   "URL": "https://www.e-ifu.com/shared-document/1561/2/0/shared?langcode=en&country=7511",
    "Source type": "OEM IFU (US)",
    "Used for device rows": "D20",
    "Accessed": "12/16/2026"
@@ -12104,15 +12104,15 @@
   {
    "Source ID": "S299",
    "Title / description": "Biosense Webster US reference, Matrix of Ablation Catheters and Compatible Devices (M-5276-1066D, revised 2023-07): catheter model vs Stockert/SMARTABLATE/nGEN generator and CARTO XP/CARTO 3 compatibility (pp. 1-3); notes: SMARTABLATE and Stockert compatible with CARTO 3 V6 and above; nGEN compatible with CARTO 3 V7 and above (p. 3)",
-   "URL": "cardio-sources library (Jeff Drive upload 2026-12-15), no public URL in SEED_MAP: ep/biosense-webster/biosense-webster_ablation-catheter-compatibility-matrix_reference_M-5276-1066_US.pdf",
+   "URL": "https://www.e-ifu.com/shared-document/9815/3/0/shared?langcode=en&country=7511",
    "Source type": "OEM compatibility matrix (US)",
    "Used for device rows": "G08, M01, G07",
    "Accessed": "12/16/2026"
   },
   {
    "Source ID": "S300",
-   "Title / description": "Boston Scientific US IFU, FARASTAR Pulsed Field Ablation Generator 1.5 (M004PF61M402, M004PF61M401, M004PF61M403; 51967769-01A): specifications (voltage 100-240 VAC, 50/60 Hz) and system components incl. FARASTAR Mapping System Module (p. 3, sections 1.2-1.3)",
-   "URL": "cardio-sources library (Jeff Drive upload 2026-12-15), no public URL in SEED_MAP: ep/boston-scientific/boston-scientific_farastar-pfa-generator-1-5_ifu_51967769-01A_US.pdf",
+   "Title / description": "Boston Scientific US IFU, FARASTAR Pulsed Field Ablation Generator 1.5 (M004PF61M402, M004PF61M401, M004PF61M403; 51967769-01A): specifications (voltage 100-240 VAC, 50/60 Hz) and system components incl. FARASTAR Mapping System Module (p. 3, sections 1.2-1.3) [Manufacturer IFU, not publicly posted]",
+   "URL": null,
    "Source type": "OEM IFU (US)",
    "Used for device rows": "G04",
    "Accessed": "12/16/2026"
@@ -12120,7 +12120,7 @@
   {
    "Source ID": "S301",
    "Title / description": "Biosense Webster US IFU, CARTO 3 System Software Version 8.5.2 (UG-5400-00852H 03A): HD Catheter Support for OCTARAY (p. 19); SKU example \"OCTARAY 2-2-2-2-2 mm\" D-1609-01-S (p. 110)",
-   "URL": "cardio-sources library (Jeff Drive upload 2026-12-15), no public URL in SEED_MAP: ep/biosense-webster/biosense-webster_carto-3-system_ifu_UG-5400-00852H_03A_US.pdf",
+   "URL": "https://www.e-ifu.com/shared-document/153899/1/1/shared?langcode=en&country=7511",
    "Source type": "OEM IFU (US)",
    "Used for device rows": "X02",
    "Accessed": "12/16/2026"
@@ -12128,7 +12128,7 @@
   {
    "Source ID": "S302",
    "Title / description": "Biosense Webster US IFU, NUVISION Ultrasound Catheter (M-5276-1106): deflection up to 120\u00ba positive / 30\u00ba negative (p. 9)",
-   "URL": "cardio-sources library (Jeff Drive upload 2026-12-15), no public URL in SEED_MAP: ep/biosense-webster/biosense-webster_nuvision-ultrasound-catheter_ifu_M-5276-1106_US.pdf",
+   "URL": "https://www.e-ifu.com/shared-document/14779/2/1/shared?langcode=en&country=7511",
    "Source type": "OEM IFU (US)",
    "Used for device rows": "X19",
    "Accessed": "12/16/2026"
@@ -12533,7 +12533,7 @@
   },
   {
    "Category": "Gap fill 12/16/2026 (staged, new manuals)",
-   "Note": "Staged on branch ep-fill-2026-12-16 from Jeff's 12/15 Drive manuals in cardio-sources (commit f8b7a58); not live. Filled from exact-model US OEM IFUs/manuals: D23 Freezor Xtra usable length, sheath size, electrode spacing (S292); D11 DE STSF electrode count (S297); D20 SMARTTOUCH non-SF (uni-directional IFU) shaft/ring French size, sheath contraindication, irrigation holes/flow (S298); A03 FlexCath Contour inner/outer diameters, 65.5 cm usable length confirmed, [Verify] removed (S293, S294); X01 PENTARAY NAV eco deflection (S290); X02 OCTARAY spacing configurations (S291, S301); X18/X19 NUVISION NAV / NUVISION deflection angles (S295, S296, S302); G08 SmartAblate compatible catheters and mapping (CARTO 3 V6 and above) (S299); M01 CARTO 3 compatible ablation catheter list supplemented from S299. New sources S290-S302. The library PDFs have no public URL, so Sources URLs give the library path."
+   "Note": "Staged on branch ep-fill-2026-12-16 from Jeff's 12/15 Drive manuals in cardio-sources (commit f8b7a58); not live. Filled from exact-model US OEM IFUs/manuals: D23 Freezor Xtra usable length, sheath size, electrode spacing (S292); D11 DE STSF electrode count (S297); D20 SMARTTOUCH non-SF (uni-directional IFU) shaft/ring French size, sheath contraindication, irrigation holes/flow (S298); A03 FlexCath Contour inner/outer diameters, 65.5 cm usable length confirmed, [Verify] removed (S293, S294); X01 PENTARAY NAV eco deflection (S290); X02 OCTARAY spacing configurations (S291, S301); X18/X19 NUVISION NAV / NUVISION deflection angles (S295, S296, S302); G08 SmartAblate compatible catheters and mapping (CARTO 3 V6 and above) (S299); M01 CARTO 3 compatible ablation catheter list supplemented from S299. New sources S290-S302. Public source links (Jeff 12/16): S290, S291, S295-S299, S301, S302 link to the matching J&J e-IFU on e-ifu.com (S298 links to newer revision M-5276-693N, cited facts unchanged). S292, S293, S294 (Medtronic) and S300 (Boston Scientific): Manufacturer IFU, not publicly posted; URL left blank."
   },
   {
    "Category": "Discrepancy",
