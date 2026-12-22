@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16",
+ "updated": "2026-12-21",
  "comparison": [
   {
    "ID": "D01",
@@ -441,20 +441,20 @@
    "Category": "Radiofrequency",
    "US status (as of 10/13/2026)": "FDA PMA approved",
    "Energy type": "Radiofrequency",
-   "Catheter design / form factor": "Focal, open-irrigated, fiber-optic contact force; bidirectional curves",
-   "French size (shaft; sheath)": "8 F (catalog)",
+   "Catheter design / form factor": "Focal, open-irrigated, fiber-optic contact force; uni-directional (D, F, J) and bi-directional (D-D, F-F, J-J, D-F, F-J) curves (S303)",
+   "French size (shaft; sheath)": "8 F (catalog); 7.5 F shaft and 8 F distal section, compatible with introducers or sheaths with a minimum diameter of 8.5 F (S303)",
    "Usable / working length": "115 cm",
    "Electrode count / configuration": "4 (tip + 3 rings); 2-2-2 mm spacing",
    "Tip / electrode / balloon size": "3.5 mm tip electrode",
    "Irrigation": "Yes - open irrigated",
    "Contact force sensing": "Yes - fiber-optic (TactiSys Quartz + EnSite Contact Force Module)",
-   "Mapping system compatibility": "EnSite (catalog lists EnSite Precision)",
-   "Required generator / console": "Compatible RF generator + TactiSys Quartz equipment",
+   "Mapping system compatibility": "EnSite (catalog lists EnSite Precision); EnSite X EP System (all versions) and EnSite Precision (v2.0.1 or later) with EnSite Contact Force Module (v2.0 or later) (S303)",
+   "Required generator / console": "Compatible RF generator + TactiSys Quartz equipment; Ampere RF Ablation Generator via TactiSys Quartz RF cable for use with Ampere Generator (PN-004 515), Ampere software v1.04 or later (S303)",
    "FDA-approved indications (catheter)": "Cardiac EP mapping and treatment of drug-refractory recurrent symptomatic paroxysmal and persistent AF with compatible RF generator and 3D mapping system",
    "FDA approval date (device/indication)": "11/04/2021 (S070, TactiCath SE with PAF + persistent AF); TactiCath Quartz original 10/24/2014",
    "PMA number (supplement)": "P130026 (S070)",
    "Notable recalls / safety notices": "Class 2 Z-1344-2022 ('invalid/expired catheter' error on EnSite Precision) and Z-0956-2022 (pre-programmed first-use date in EEPROM) - both terminated Aug 2026",
-   "Source IDs - specs": "S61, S63",
+   "Source IDs - specs": "S61, S63, S303",
    "Source IDs - regulatory": "S62, S63",
    "Source IDs - recalls/safety": "S64, S65",
    "Source URLs (all for this row)": "[S61] https://www.cardiovascular.abbott/content/dam/cv/cardiovascular/hcp/products/electrophysiology/tacticath-se/documents/ep-tacticath-se-full-catalog-page.pdf\n[S63] https://www.accessdata.fda.gov/cdrh_docs/pdf13/P130026B.pdf\n[S62] https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpma/pma.cfm?id=P130026S070\n[S64] https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfres/res.cfm?id=194347\n[S65] https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfres/res.cfm?id=192750",
@@ -767,13 +767,13 @@
    "Family": "Generators and consoles",
    "Category": "Radiofrequency",
    "Energy type(s)": "Radiofrequency",
-   "Compatible catheters (exact models)": "FlexAbility SE via cable A-FASE-CBL4 (S93); TactiFlex Duo RF mode with Ampere v1.2.0 (S77); TactiFlex SE (catheter row D16, S57). TactiCath SE: catheter row says \"compatible RF generator\" [GAP]",
+   "Compatible catheters (exact models)": "FlexAbility SE via cable A-FASE-CBL4 (S93); TactiFlex Duo RF mode with Ampere v1.2.0 (S77); TactiFlex SE (catheter row D16, S57). TactiCath SE (D17) via TactiSys Quartz RF cable for use with Ampere Generator (PN-004 515), Ampere software v1.04 or later (S303)",
    "Compatible mapping systems": "EnSite (Velocity/Precision/X via catheter) (S93); TactiSys Quartz equipment for contact force (S77)",
    "Pumps / accessories": "Cool Point irrigation pump and tubing set (S93); Ampere remote control and system kit (S109)",
    "Key output specs": "With FlexAbility per IFU: initial 20 W, maximum 50 W, default temperature-control mode (S93)",
    "PMA number (supplement)": "P130026/S086; P130026/S102 (also filed under P110016, P040014, P040042, P960016, P060019)",
    "FDA approval date": "[GAP] original approval date; 11/29/2023 (S086); 08/07/2026 (S102, v1.2.0)",
-   "Source IDs": "S93, S92, S77, S57, S109",
+   "Source IDs": "S93, S92, S77, S57, S109, S303",
    "Source URLs (all for this row)": "[S93] https://www.accessdata.fda.gov/cdrh_docs/pdf11/P110016S080C.pdf\n[S92] https://www.accessdata.fda.gov/cdrh_docs/pdf11/P110016S080B.pdf\n[S77] https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpma/pma.cfm?id=P130026S102\n[S57] https://www.cardiovascular.abbott/us/en/hcp/products/electrophysiology/ablation-technology/tactiflex-se-ablation-catheter/ordering-information.html\n[S109] https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpma/pma.cfm?id=P130026S086",
    "Notes / gaps for this row": null
   },
@@ -907,13 +907,13 @@
    "Category": "Electroanatomic",
    "Current version": "v6.1 with EnSite AI Geo Software Licenses (K261729, S120)",
    "Localization technology": "Hybrid: magnetic-primary or impedance-based navigation modes (S126); Surface Electrode Kit (S126)",
-   "Compatible ablation catheters (exact models)": "Volt PFA catheter SE A-VOLT-01 (v4.0, S123); TactiFlex Duo SE (v6.0, S122); TactiFlex SE (S135); FlexAbility SE (v1.0+, S93). Visualization of FARAWAVE (v3.1, S125)",
+   "Compatible ablation catheters (exact models)": "Volt PFA catheter SE A-VOLT-01 (v4.0, S123); TactiFlex Duo SE (v6.0, S122); TactiFlex SE (S135); FlexAbility SE (v1.0+, S93). Visualization of FARAWAVE (v3.1, S125); TactiCath SE (all versions, S303)",
    "Compatible mapping / diagnostic catheters": "Advisor VL Circular SE, Advisor FL Circular SE, Advisor HD Grid SE (S126); Advisor HD Grid X SE (v3.1, S125)",
    "Compatible generators / integrations": "Current PFA Generator (v4.0, S123); TactiSys Quartz Equipment for the Contact Force module (S121); PFA Index license (S121); AI Geo license (S120)",
    "ICE integration": "Yes: ViewFlex X ICE Catheter SE with Mindray ViewMate Multi Ultrasound System V2.0; 2D ICE features (v5.0, S124)",
    "FDA 510(k)/PMA number": "K261729 (v6.1); K262006; K260212; K252013; K251234; K242016; K223094; K202066 (original)",
    "FDA clearance date": "09/17/2026 (v6.1); 11/25/2020 (original)",
-   "Source IDs": "S120, S121, S122, S123, S124, S125, S126, S135, S93",
+   "Source IDs": "S120, S121, S122, S123, S124, S125, S126, S135, S93, S303",
    "Source URLs (all for this row)": "[S120] https://www.accessdata.fda.gov/cdrh_docs/pdf26/K261729.pdf\n[S121] https://www.accessdata.fda.gov/cdrh_docs/pdf26/K262006.pdf\n[S122] https://www.accessdata.fda.gov/cdrh_docs/pdf26/K260212.pdf\n[S123] https://www.accessdata.fda.gov/cdrh_docs/pdf25/K252013.pdf\n[S124] https://www.accessdata.fda.gov/cdrh_docs/pdf25/K251234.pdf\n[S125] https://www.accessdata.fda.gov/cdrh_docs/pdf24/K242016.pdf\n[S126] https://www.accessdata.fda.gov/cdrh_docs/pdf20/K202066.pdf\n[S135] https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K223094\n[S93] https://www.accessdata.fda.gov/cdrh_docs/pdf11/P110016S080C.pdf",
    "Notes / gaps for this row": null
   },
@@ -12132,6 +12132,14 @@
    "Source type": "OEM IFU (US)",
    "Used for device rows": "X19",
    "Accessed": "12/16/2026"
+  },
+  {
+   "Source ID": "S303",
+   "Title / description": "Abbott US IFU, TactiCath Contact Force Ablation Catheter, Sensor Enabled (A-TCSE-D, -F, -J, -DD, -FF, -JJ, -DF, -FJ; ARTEN600294865 A, (c) 2022): 7.5 F shaft and 8 F distal section, minimum 8.5 F introducer/sheath, 6-hole tip, uni- and bi-directional curve models (p. 3, Table 1); Table 2 Compatible Systems: Ampere RF Ablation Generator via TactiSys Quartz RF cable for use with Ampere Generator (PN-004 515), v1.04 or later; Cool Point Irrigation Pump with tubing set 85785, v24 or later; EnSite Precision v2.0.1 or later; EnSite Contact Force Module v2.0 or later; EnSite X EP System, all versions; optional A-ENS-MAGEXT-CBL (p. 3, Table 2); connects to TactiSys Quartz Equipment (PN-004 400) (p. 3) [Manufacturer IFU, not publicly posted]",
+   "URL": null,
+   "Source type": "OEM IFU (US)",
+   "Used for device rows": "D17, G09, M02",
+   "Accessed": "12/21/2026"
   }
  ],
  "notes": [
@@ -12554,6 +12562,14 @@
   {
    "Category": "Gap \u2014 checked 12/16/2026, still open",
    "Note": "Diagnostic & ICE: X02 OCTARAY French size and usable length (IFU gives only 2 F spines and 8.5 F guiding sheath; figure labels usable length without a value), CARTO version (only \"compatible versions\"); X03 LASSO NAV (new IFU is LASSO NAV eco M-5276-744E, a different product name; not used); X04 LASSO NAV Duo Loop usable length (no IFU in library); X05/X06/X07 DECANAV and Webster CS (no IFU in library); X16 SOUNDSTAR eco deflection (no IFU); X17 SOUNDSTAR CRYSTAL (no catheter IFU; release notes add GE Vivid iq with SONATA module only); X19 NUVISION mapping (IFU names only GE ultrasound systems); Abbott/Siemens/Philips/Medtronic Achieve ICE and diagnostic partials (no new manuals). Comparison: D11 DE STSF usable length; D12 STSF usable length and spacing (no STSF IFU); D13 QDOT usable length (not in QDOT IFU); D14, D15, D19 no new manuals; cryo/PFA mapping gaps D03, D04, D08, D23. Sheaths: A08/A09 VersaCross compatible ablation catheters not named in VersaCross IFUs; A10 VersaCross Connect VXA-AG not named in the Connect IFUs, which give 8.5 F OD (VIZIGO version) vs 13 F OD (FARADRIVE version); A13 BRK mapping visibility; A14/A15 legacy. Generators: output specs for G02, G03, G05, G08, G11; original approval dates G09, G10."
+  },
+  {
+   "Category": "Gap fill 12/21/2026 (staged, Abbott manuals)",
+   "Note": "Staged on branch ep-fill-2026-12-21 from 5 Abbott EP PDFs found in the 12/20 Drive upload (misfiled in Drive CRM/); not live. Source S303 = Abbott US IFU ARTEN600294865 A (TactiCath SE, Federal law (U.S.) caution p. 35). Resolved partial: G09 Ampere compatible catheters, TactiCath SE now named (Table 2, p. 3). Supplemented: M02 EnSite X compatible ablation catheters adds TactiCath SE (all versions). D17: appended Ampere (PN-004 515 cable, v1.04+) to required generator and EnSite X / EnSite Precision / Contact Force Module to mapping; French size adds IFU 7.5 F shaft / 8 F distal, min 8.5 F sheath alongside catalog 8 F. D17 design changed from \"bidirectional curves\" to uni- and bi-directional (IFU Table 1 lists A-TCSE-D/F/J uni and -DD/FF/JJ/DF/FJ bi). Resolves the open points in Notes rows \"Generator cross-check\" and \"Mapping cross-check\" for D17. Not changed: PS23/PS24 generator slots (Labeled status None) although Table 2 names Ampere."
+  },
+  {
+   "Category": "Checked 12/21/2026, no change",
+   "Note": "Inquiry Steerable Diagnostic Catheter IFU ARTMT600181796 B (US+CE): Inquiry OEM has no Diagnostic & ICE row (left out 10/26/2026); IFU gives no per-model specs (\"See label for outer diameter\"), so no fill. Fast-Cath Duo/Trio ARTMT600160757 B, Fast-Cath Hemostasis ARTMT600160758 B, Fast-Cath Guiding Introducer ARTMT600160778 B: English sections carry the Federal law (U.S.) caution, but give no usable lengths (\"variety of French sizes and usable lengths\"), no curve names and no named catheters; A15 Fast-Cath gaps are logged as legacy (12/16 note). A14 Swartz is not named in the Guiding Introducer IFU. No values changed from these four PDFs."
   }
  ],
  "categories": [
