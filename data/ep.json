@@ -388,7 +388,7 @@
    "US status (as of 10/13/2026)": "FDA PMA approved",
    "Energy type": "Dual: radiofrequency + pulsed field (focal)",
    "Catheter design / form factor": "Focal, flexible-tip, contact-force, irrigated; uni-/bi-directional models (D, F, J, DD, DF, FF...)",
-   "French size (shaft; sheath)": "[GAP] Not confirmed in sources reviewed",
+   "French size (shaft; sheath)": "8 F shaft (AccessGUDID \"Catheter Gauge: 8.0000 French\", A-TFDM-D/-F/-J/-DF/-FF, S311); sheath [GAP] minimum sheath size not confirmed",
    "Usable / working length": "[GAP] Not confirmed",
    "Electrode count / configuration": "[GAP] Not confirmed",
    "Tip / electrode / balloon size": "4 mm flexible tip (per Abbott-cited study titles/labeling)",
@@ -400,10 +400,10 @@
    "FDA approval date (device/indication)": "09/04/2026 (Abbott announced 09/08/2026)",
    "PMA number (supplement)": "P220013 (S028, panel-track)",
    "Notable recalls / safety notices": "None found (approved ~5 weeks before search)",
-   "Source IDs - specs": "S55",
+   "Source IDs - specs": "S55, S311",
    "Source IDs - regulatory": "S54, S56, S77, S78",
    "Source IDs - recalls/safety": "S73",
-   "Source URLs (all for this row)": "[S55] https://www.cardiovascular.abbott/us/en/hcp/products/electrophysiology/ablation-technology/pulse-field-ablation/tactiflex-duo-system.html\n[S54] https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpma/pma.cfm?id=P220013S028\n[S56] https://abbott.mediaroom.com/2026-09-08-Abbott-receives-FDA-approval-for-its-TactiFlex-TM-Duo-Ablation-Catheter-to-treat-people-with-abnormal-heart-rhythms\n[S73] https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfRES/res.cfm?start_search=1&pnumber=P230017\n[S77] https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpma/pma.cfm?id=P130026S102\n[S78] https://www.accessdata.fda.gov/cdrh_docs/pdf22/P220013S028A.pdf",
+   "Source URLs (all for this row)": "[S55] https://www.cardiovascular.abbott/us/en/hcp/products/electrophysiology/ablation-technology/pulse-field-ablation/tactiflex-duo-system.html\n[S54] https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpma/pma.cfm?id=P220013S028\n[S56] https://abbott.mediaroom.com/2026-09-08-Abbott-receives-FDA-approval-for-its-TactiFlex-TM-Duo-Ablation-Catheter-to-treat-people-with-abnormal-heart-rhythms\n[S73] https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfRES/res.cfm?start_search=1&pnumber=P230017\n[S77] https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpma/pma.cfm?id=P130026S102\n[S78] https://www.accessdata.fda.gov/cdrh_docs/pdf22/P220013S028A.pdf\n[S311] https://accessgudid.nlm.nih.gov/devices/05415067052445",
    "Notes / gaps for this row": "Newest US approval in set; IFU dimensional specs should be added when US IFU is accessible. FDA SSED (P220013S028B) still not posted as of 10/26/2026; approval order (S78) has no dimensional specs."
   },
   {
@@ -772,9 +772,9 @@
    "Pumps / accessories": "Cool Point irrigation pump and tubing set (S93); Ampere remote control and system kit (S109)",
    "Key output specs": "With FlexAbility per IFU: initial 20 W, maximum 50 W, default temperature-control mode (S93)",
    "PMA number (supplement)": "P130026/S086; P130026/S102 (also filed under P110016, P040014, P040042, P960016, P060019)",
-   "FDA approval date": "[GAP] original approval date; 11/29/2023 (S086); 08/07/2026 (S102, v1.2.0)",
-   "Source IDs": "S93, S92, S77, S57, S109, S303",
-   "Source URLs (all for this row)": "[S93] https://www.accessdata.fda.gov/cdrh_docs/pdf11/P110016S080C.pdf\n[S92] https://www.accessdata.fda.gov/cdrh_docs/pdf11/P110016S080B.pdf\n[S77] https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpma/pma.cfm?id=P130026S102\n[S57] https://www.cardiovascular.abbott/us/en/hcp/products/electrophysiology/ablation-technology/tactiflex-se-ablation-catheter/ordering-information.html\n[S109] https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpma/pma.cfm?id=P130026S086\n[S303] Manufacturer IFU, not publicly posted",
+   "FDA approval date": "March 2014 original approval (St. Jude Medical FY2014 Form 10-K: \"in March 2014 the Ampere TM RF Generator was approved by the FDA\"; exact day not stated, S312); 11/29/2023 (S086); 08/07/2026 (S102, v1.2.0)",
+   "Source IDs": "S93, S92, S77, S57, S109, S303, S312",
+   "Source URLs (all for this row)": "[S93] https://www.accessdata.fda.gov/cdrh_docs/pdf11/P110016S080C.pdf\n[S92] https://www.accessdata.fda.gov/cdrh_docs/pdf11/P110016S080B.pdf\n[S77] https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpma/pma.cfm?id=P130026S102\n[S57] https://www.cardiovascular.abbott/us/en/hcp/products/electrophysiology/ablation-technology/tactiflex-se-ablation-catheter/ordering-information.html\n[S109] https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpma/pma.cfm?id=P130026S086\n[S303] Manufacturer IFU, not publicly posted\n[S312] https://www.sec.gov/Archives/edgar/data/203077/000020307715000003/stj20140103201510-k.htm",
    "Notes / gaps for this row": null
   },
   {
@@ -802,13 +802,13 @@
    "Category": "Radiofrequency",
    "Energy type(s)": "Radiofrequency",
    "Compatible catheters (exact models)": "Catheters under P150005, P920047 and P020025 (S90, S113): IntellaNav MiFi OI (D21); STABLEPOINT (EU spec sheet only, S31) [GAP: US per-model list not obtained]",
-   "Compatible mapping systems": "[GAP] Not stated in FDA record",
+   "Compatible mapping systems": "RHYTHMIA HDx Mapping System, now OPAL HDx (BSC US INTELLAGEN brochure EP-1928706-AA: \"When the RHYTHMIA HDx Mapping System is connected to the INTELLAGEN RF Generator...\"; \"RHYTHMIA HDx has evolved into the OPAL HDx Mapping System\", S313) [GAP: software versions not stated]",
    "Pumps / accessories": "RF generator, remote control, irrigation pump, tubing set and foot pedal (S90)",
    "Key output specs": "Maximum RF output 100 W (preset dependent); RF maximum output voltage 290 Vp; RF maximum output current 1.7 A; modes: power control (all presets), temperature control (small tip & high-power); power 115-120 V/230 V (50/60 Hz) (S306, generator specifications table)",
    "PMA number (supplement)": "P150005/S079; P920047/S133; P020025/S141",
    "FDA approval date": "07/17/2024",
-   "Source IDs": "S90, S113, S31, S306",
-   "Source URLs (all for this row)": "[S90] https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpma/pma.cfm?id=P150005S079\n[S113] https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpma/pma.cfm?id=P920047S133\n[S31] https://www.bostonscientific.com/content/dam/bostonscientific/ep/Electrophysiology%20Portfolio/Rhythmia/intellanav-stablepoint/EP-815001-AB_STABLEPOINT_SPECSHEET.pdf\n[S306] https://www.bostonscientific.com/us/en/healthcare-professionals/products/cardiac-ablation-generators/intellagen-cardiac-ablation-system/fp90000167.html",
+   "Source IDs": "S90, S113, S31, S306, S313",
+   "Source URLs (all for this row)": "[S90] https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpma/pma.cfm?id=P150005S079\n[S113] https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpma/pma.cfm?id=P920047S133\n[S31] https://www.bostonscientific.com/content/dam/bostonscientific/ep/Electrophysiology%20Portfolio/Rhythmia/intellanav-stablepoint/EP-815001-AB_STABLEPOINT_SPECSHEET.pdf\n[S306] https://www.bostonscientific.com/us/en/healthcare-professionals/products/cardiac-ablation-generators/intellagen-cardiac-ablation-system/fp90000167.html\n[S313] https://www.bostonscientific.com/content/dam/bsc/us/ep/intellagen/INTELLAGEN_Brochure_EP-1928706-AA.pdf",
    "Notes / gaps for this row": null
   },
   {
@@ -959,7 +959,7 @@
    "System": "Affera Integrated Mapping System (originally Affera Mapping System AFR-00003)",
    "Family": "Mapping systems",
    "Category": "Electroanatomic",
-   "Current version": "[GAP] Version not stated; latest clearance K262005 (S129)",
+   "Current version": "Affera Prism-2 Mapping Software (Medtronic announced FDA clearance 09/30/2026, S314); latest 510(k) listed K262005 (08/21/2026, S129) [GAP: numeric version not stated]",
    "Localization technology": "Hybrid: electromagnetic (field generator under the table, passive sensors) plus impedance tracking (S129, S130, S131)",
    "Compatible ablation catheters (exact models)": "Sphere-9 AFR-00001 (S05); \"additional Affera catheters\" (S129) [GAP: models not named]",
    "Compatible mapping / diagnostic catheters": "Compatible Medtronic and third-party catheters without EM sensors via the impedance patch kit (S131) [GAP: models not named]",
@@ -967,8 +967,8 @@
    "ICE integration": "[GAP] Not found",
    "FDA 510(k)/PMA number": "K262005; K243892; K241828; K233943 (original)",
    "FDA clearance date": "08/21/2026 (latest); 03/08/2024 (original)",
-   "Source IDs": "S129, S130, S131, S05",
-   "Source URLs (all for this row)": "[S129] https://www.accessdata.fda.gov/cdrh_docs/pdf26/K262005.pdf\n[S130] https://www.accessdata.fda.gov/cdrh_docs/pdf23/K233943.pdf\n[S131] https://www.accessdata.fda.gov/cdrh_docs/pdf24/K241828.pdf\n[S05] https://www.accessdata.fda.gov/cdrh_docs/pdf24/P240013B.pdf",
+   "Source IDs": "S129, S130, S131, S05, S314",
+   "Source URLs (all for this row)": "[S129] https://www.accessdata.fda.gov/cdrh_docs/pdf26/K262005.pdf\n[S130] https://www.accessdata.fda.gov/cdrh_docs/pdf23/K233943.pdf\n[S131] https://www.accessdata.fda.gov/cdrh_docs/pdf24/K241828.pdf\n[S05] https://www.accessdata.fda.gov/cdrh_docs/pdf24/P240013B.pdf\n[S314] https://news.medtronic.com/2026-09-30-Medtronic-announces-regulatory-milestones-for-newest-cardiac-mapping-and-ablation-software",
    "Notes / gaps for this row": null
   },
   {
@@ -1625,7 +1625,7 @@
    "Family": "Diagnostic catheters",
    "Category": "Steerable, standard; Multipolar or decapolar",
    "Listed category": "Diagnostic: steerable EP (quadripolar/multipolar)",
-   "French size": "[GAP]",
+   "French size": "6F (AccessGUDID \"6 F Diameter\": Dynamic XT M0042011030, Dynamic Tip M0042003440, EP XT M0042010070, S309; BSC US diagnostic catheter brochure EP-287302-AE lists 6F for Dynamic XT, Dynamic Tip and EP XT, S310)",
    "Usable length": "[GAP]",
    "Electrode count / spacing (diagnostic) or imaging specs (ICE: 2D/3D/4D, frequency)": "[GAP]",
    "Deflection": "Unidirectional; plunger (Dynamic Tip/XT) or rotating handle (EP-XT), single pull cable (S170)",
@@ -1633,8 +1633,8 @@
    "Compatible ultrasound consoles (ICE)": "Not applicable (diagnostic catheter)",
    "FDA 510(k)/PMA number": "K240366",
    "FDA clearance date": "11/01/2024",
-   "Source IDs": "S170",
-   "Source URLs (all for this row)": "[S170] https://www.accessdata.fda.gov/cdrh_docs/pdf24/K240366.pdf",
+   "Source IDs": "S170, S309, S310",
+   "Source URLs (all for this row)": "[S170] https://www.accessdata.fda.gov/cdrh_docs/pdf24/K240366.pdf\n[S309] https://accessgudid.nlm.nih.gov/devices/08714729877639\n[S310] https://www.bostonscientific.com/content/dam/bostonscientific/ep/general/EP-287302-AE_Diagnostic%20Catheters%20eBrochure%20MAY%202020_FINAL.pdf",
    "Notes / gaps for this row": "The summary gives no French size, length or electrode count."
   },
   {
@@ -1705,7 +1705,7 @@
    "Usable length": "90 cm (S173)",
    "Electrode count / spacing (diagnostic) or imaging specs (ICE: 2D/3D/4D, frequency)": "2D array on ASIC: real-time 2D, 3D and multiplane; 4D; 4-10 MHz (S173, S174)",
    "Deflection": "Deflectable; array rotates independently (S174); deflects up to 120\u00ba in the positive direction and 30\u00ba in the negative (opposite) direction (S296, S302)",
-   "Compatible mapping systems (exact versions where stated)": "[GAP] No location sensor stated",
+   "Compatible mapping systems (exact versions where stated)": "None; US IFU label symbol \"NON NAV: Not a navigation catheter\" (S302); K241540 indications give CARTO 3 location information only for NUVISION NAV (S174)",
    "Compatible ultrasound consoles (ICE)": "GE Vivid S70N and GE E95 (S174)",
    "FDA 510(k)/PMA number": "K241540 (original K201775)",
    "FDA clearance date": "06/28/2024; 03/05/2021 (original)",
@@ -1839,7 +1839,7 @@
    "Electrode count / spacing (diagnostic) or imaging specs (ICE: 2D/3D/4D, frequency)": "20 mm loop, 8 evenly spaced radiopaque electrodes (S27)",
    "Deflection": "Circular shape established once deployed through the POLARx central guidewire lumen into the PV (S27)",
    "Compatible mapping systems (exact versions where stated)": "No 3D-mapping integration described; proximal handle integrates with standard EP lab recording systems via the EP Electrical Cable 2320 (S27)",
-   "Compatible ultrasound consoles (ICE)": null,
+   "Compatible ultrasound consoles (ICE)": "Not applicable (diagnostic catheter)",
    "FDA 510(k)/PMA number": "K223824 (cleared with POLARSHEATH); also listed as a P220032 system component",
    "FDA clearance date": "03/22/2023 (K223824); system PMA 08/08/2023",
    "Source IDs": "S27, S144",
@@ -12180,6 +12180,54 @@
    "Source type": "Manufacturer product page (US)",
    "Used for device rows": "X24",
    "Accessed": "12/25/2026"
+  },
+  {
+   "Source ID": "S309",
+   "Title / description": "AccessGUDID device records, Boston Scientific Dynamic XT (M0042011030, DI 08714729877639), Dynamic Tip (M0042003440, DI 08714729877486), EP XT (M0042010070, DI 08714729877592): device size \"6 F Diameter\" (also \"2.00 mm Diameter\"); no usable length listed",
+   "URL": "https://accessgudid.nlm.nih.gov/devices/08714729877639",
+   "Source type": "AccessGUDID (FDA/NLM)",
+   "Used for device rows": "X15",
+   "Accessed": "12/25/2026"
+  },
+  {
+   "Source ID": "S310",
+   "Title / description": "Boston Scientific US diagnostic catheter brochure EP-287302-AE (May 2020; Caution: Federal law (USA)): Dynamic XT, Dynamic Tip and EP XT steerable diagnostic catheter pages each list 6F",
+   "URL": "https://www.bostonscientific.com/content/dam/bostonscientific/ep/general/EP-287302-AE_Diagnostic%20Catheters%20eBrochure%20MAY%202020_FINAL.pdf",
+   "Source type": "Manufacturer brochure (US)",
+   "Used for device rows": "X15",
+   "Accessed": "12/25/2026"
+  },
+  {
+   "Source ID": "S311",
+   "Title / description": "AccessGUDID device records, Abbott TactiFlex Duo Sensor Enabled (A-TFDM-DF DI 05415067052445; also A-TFDM-D, -J, -FF; P220013/S028): \"Catheter Gauge: 8.0000 French\"; \"Length: 115.0000 Centimeter\" (GUDID does not say usable vs overall, so length not entered)",
+   "URL": "https://accessgudid.nlm.nih.gov/devices/05415067052445",
+   "Source type": "AccessGUDID (FDA/NLM)",
+   "Used for device rows": "D15",
+   "Accessed": "12/25/2026"
+  },
+  {
+   "Source ID": "S312",
+   "Title / description": "St. Jude Medical Form 10-K for fiscal year ended January 3, 2015 (SEC): \"in March 2014 the Ampere TM RF Generator was approved by the FDA.\" Exact day not stated. openFDA PMA records do not name Ampere before 2016.",
+   "URL": "https://www.sec.gov/Archives/edgar/data/203077/000020307715000003/stj20140103201510-k.htm",
+   "Source type": "SEC filing",
+   "Used for device rows": "G09",
+   "Accessed": "12/25/2026"
+  },
+  {
+   "Source ID": "S313",
+   "Title / description": "Boston Scientific US brochure, INTELLAGEN Cardiac Ablation System (EP-1928706-AA): \"When the RHYTHMIA HDx Mapping System is connected to the INTELLAGEN RF Generator, the impedance reading on the generator may be higher than expected.\"; \"RHYTHMIA HDx has evolved into the OPAL HDx Mapping System.\" No software versions stated.",
+   "URL": "https://www.bostonscientific.com/content/dam/bsc/us/ep/intellagen/INTELLAGEN_Brochure_EP-1928706-AA.pdf",
+   "Source type": "Manufacturer brochure (US)",
+   "Used for device rows": "G11",
+   "Accessed": "12/25/2026"
+  },
+  {
+   "Source ID": "S314",
+   "Title / description": "Medtronic press release 09/30/2026: FDA clearance and CE Mark for the latest Affera Prism-2 Mapping Software. No numeric version string.",
+   "URL": "https://news.medtronic.com/2026-09-30-Medtronic-announces-regulatory-milestones-for-newest-cardiac-mapping-and-ablation-software",
+   "Source type": "Manufacturer press release",
+   "Used for device rows": "M05",
+   "Accessed": "12/25/2026"
   }
  ],
  "notes": [
@@ -12614,6 +12662,10 @@
   {
    "Category": "Gap fill 12/25/2026 (internet US blank search)",
    "Note": "Staged on branch ep-fill-2026-12-25, then pushed live with Jeff's approval (\"Live\"). Current USA commercially sold devices only; exact-model US official sources. Filled gaps: G02 HexaGen RF generator key output specs (S304 US spec sheet, S305 US user manual Table 7); G03 HexaPulse PF generator key output specs (S304, S305); G11 INTELLAGEN key output specs (S306 BSC US product page). Resolved partials: D21 INTELLANAV MIFI OI sheath size, minimum 8.5 F sheath/introducer (S307 BSC US indications page); X24 AcuNav Crystal compatible ultrasound consoles, ACUSON Origin / SC2000 / P500 (S308 J&J US product page). Checked, no fill: Volt and TactiFlex Duo SSEDs (P250022B, P220013S028B) still 404; QDOT MICRO US page shows \"Length: 115 cm\" but the label-to-value pairing is ambiguous in the page layout, not used; A10 VersaCross Connect VXA-AG (US brochure/IFUs give dimensions for the VIZIGO and FARADRIVE versions, not VXA-AG); D22 FlexAbility ring count (SSED figure labels \"Ring Electrode\" without a count); D21 mini-electrode count (US page says three ring electrodes, not mini-electrode count). Legacy skipped: A14 Swartz, A15 Fast-Cath."
+  },
+  {
+   "Category": "Verification 12/25/2026b (staged, pasted US FDA/GUDID/SEC/manufacturer leads)",
+   "Note": "Staged on branch ep-fill-2026-12-25b; not live. Each pasted lead checked against its official US source. Filled: X15 EP-XT/Dynamic Tip/Dynamic XT French size 6F (S309 AccessGUDID, S310 BSC US brochure); X19 NUVISION non-NAV mapping compatibility None (S302 US IFU \"NON NAV: Not a navigation catheter\"); X26 POLARMAP ICE consoles set to \"Not applicable (diagnostic catheter)\" (same convention as other diagnostic catheters). Resolved partial: G09 Ampere original approval March 2014 (S312 St. Jude FY2014 10-K; exact day not stated). Partial fills: D15 TactiFlex Duo 8 F shaft (S311 AccessGUDID; sheath size open; GUDID \"Length: 115 cm\" not entered because it is not labeled usable length); G11 INTELLAGEN mapping RHYTHMIA HDx / OPAL HDx (S313 US brochure; versions open); M05 Affera current software Affera Prism-2 (S314; numeric version open). Not staged: Maestro 4000 original approval (P980003/S052 and P020025/S060 on 12/19/2014 are design/labeling/site changes, not original approval); D12 STSF length (AccessGUDID lists no device sizes); QDOT MICRO length (page layout still ambiguous); LASSO NAV length (US page describes LASSO NAV eco); OCTARAY shaft 8F (not found on US page text; IFU gives 2 F spines and 8.5 F sheath); A05/A06/A04 curve options (sources give deflection angle/reach, not curve options); A01/A02/A08 compatible catheters (general introducer indications, kept as gaps); A10 VXA-AG (US brochure marks the Agilis NxT version pending 510(k), not available for sale in the US); mapping/ICE \"None\" claims based only on absence of mention (G13, D08, M04, M03, X20, M05 ICE, G01)."
   }
  ],
  "categories": [
