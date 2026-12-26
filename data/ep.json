@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21",
+ "updated": "2026-12-25",
  "comparison": [
   {
    "ID": "D01",
@@ -550,7 +550,7 @@
    "US status (as of 10/13/2026)": "FDA PMA approved",
    "Energy type": "Radiofrequency",
    "Catheter design / form factor": "Focal, quadripolar, open-irrigated (Total Tip Cooling) with mini electrodes in tip and magnetic (IntellaNav) tracking; Standard, Large and Asymmetric curves (BSC US page)",
-   "French size (shaft; sheath)": "7.5F shaft; tip 7.5F (BSC US page) [GAP: sheath size not on US page]",
+   "French size (shaft; sheath)": "7.5F shaft; tip 7.5F (BSC US page); sheath: do not use with a long sheath or a short introducer < 8.5F (BSC US indications page, S307)",
    "Usable / working length": "110 cm shaft length (BSC US page) [labeled shaft length]",
    "Electrode count / configuration": "Quadripolar; 2.5 mm electrode spacing; mini electrodes in tip (BSC US page) [GAP: mini-electrode count not stated on US page]",
    "Tip / electrode / balloon size": "4.5 mm tip (BSC US page)",
@@ -562,10 +562,10 @@
    "FDA approval date (device/indication)": "08/22/2017 (S017, device); PAF 08/01/2018 (S035)",
    "PMA number (supplement)": "P150005 (S017, S035)",
    "Notable recalls / safety notices": "Not checked (recall checks paused per Jeff, 10/2026)",
-   "Source IDs - specs": "S86",
+   "Source IDs - specs": "S86, S307",
    "Source IDs - regulatory": "S87, S88, S89, S90, S91",
    "Source IDs - recalls/safety": null,
-   "Source URLs (all for this row)": "[S86] https://www.bostonscientific.com/en-US/products/catheters--ablation/intellanav-mifi-oi.html\n[S87] https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpma/pma.cfm?id=P150005S017\n[S88] https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpma/pma.cfm?id=P150005S035\n[S89] https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpma/pma.cfm?id=P150005S049\n[S90] https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpma/pma.cfm?id=P150005S079\n[S91] https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpma/pma.cfm?id=P150005S088",
+   "Source URLs (all for this row)": "[S86] https://www.bostonscientific.com/en-US/products/catheters--ablation/intellanav-mifi-oi.html\n[S87] https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpma/pma.cfm?id=P150005S017\n[S88] https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpma/pma.cfm?id=P150005S035\n[S89] https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpma/pma.cfm?id=P150005S049\n[S90] https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpma/pma.cfm?id=P150005S079\n[S91] https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpma/pma.cfm?id=P150005S088\n[S307] https://www.bostonscientific.com/en-US/products/catheters--ablation/intellanav-mifi-oi/intellanav-oi-indications.html",
    "Notes / gaps for this row": "Added 10/26/2026 (RF batch). Conflict: BSC US page lists tip size 7.5F/4.5 mm (model M004 PMR9620 0); BSC EU page lists 7 F (2.34 mm)/4.5 mm tip and 110 cm effective length (model M004 EPMR9620 0). US page value used. FDA SSED for S017/S035 not posted (404)."
   },
   {
@@ -651,11 +651,11 @@
    "Compatible catheters (exact models)": "Sphere-9 catheter AFR-00001 (S05)",
    "Compatible mapping systems": "Affera mapping system (HexaMap catheter interface unit; Prism-1 per catheter row) (S05)",
    "Pumps / accessories": "HexaFlow irrigation pump AFR-00005; tubing set AFR-00002; catheter extension cable AFR-00006; foot pedal, remote control, return electrode adapter, fiber-optic communication cable, generator link cable (S05)",
-   "Key output specs": "[GAP] Power/temperature settings not extracted from SSED",
+   "Key output specs": "Temperature-controlled RF energy delivery (S304). RF power output frequency 488 kHz; RF output voltage 0-240 VRMS; RF output current 0-3.75 ARMS; RF impedance operating range 20-120 ohm; temperature operating range 20-100 \u00b0C (S305, Table 7)",
    "PMA number (supplement)": "P240013",
    "FDA approval date": "10/24/2024",
-   "Source IDs": "S05, S07, S80",
-   "Source URLs (all for this row)": "[S05] https://www.accessdata.fda.gov/cdrh_docs/pdf24/P240013B.pdf\n[S07] https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpma/pma.cfm?id=P240013\n[S80] https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpma/pma.cfm?id=P240013S028",
+   "Source IDs": "S05, S07, S80, S304, S305",
+   "Source URLs (all for this row)": "[S05] https://www.accessdata.fda.gov/cdrh_docs/pdf24/P240013B.pdf\n[S07] https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpma/pma.cfm?id=P240013\n[S80] https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpma/pma.cfm?id=P240013S028\n[S304] https://www.medtronic.com/content/dam/medtronic-wide/public/united-states/products/surgical-energy/ablation/cas-affera-prism-2-spec-sheet.pdf\n[S305] https://www.medtronic.com/content/dam/emanuals/crdm/M050221C001DOC1_RevC_color_view.pdf",
    "Notes / gaps for this row": null
   },
   {
@@ -668,11 +668,11 @@
    "Compatible catheters (exact models)": "Sphere-9 catheter AFR-00001 (S05)",
    "Compatible mapping systems": "Affera mapping system (works with HexaGen and HexaMap CIU) (S05)",
    "Pumps / accessories": "Generator link cable, ablation return link cable, generator communication cables (2), power cord, equipotential cable (S05)",
-   "Key output specs": "[GAP] Voltage/waveform values not stated in SSED",
+   "Key output specs": "Unipolar/biphasic PF energy delivery (S304). PF output voltage (peak) 3333 Vpeak; PF output current (peak) 57 A; PF impedance operating range 20-120 ohm (S304; S305, Table 7)",
    "PMA number (supplement)": "P240013",
    "FDA approval date": "10/24/2024",
-   "Source IDs": "S05, S07",
-   "Source URLs (all for this row)": "[S05] https://www.accessdata.fda.gov/cdrh_docs/pdf24/P240013B.pdf\n[S07] https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpma/pma.cfm?id=P240013",
+   "Source IDs": "S05, S07, S304, S305",
+   "Source URLs (all for this row)": "[S05] https://www.accessdata.fda.gov/cdrh_docs/pdf24/P240013B.pdf\n[S07] https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpma/pma.cfm?id=P240013\n[S304] https://www.medtronic.com/content/dam/medtronic-wide/public/united-states/products/surgical-energy/ablation/cas-affera-prism-2-spec-sheet.pdf\n[S305] https://www.medtronic.com/content/dam/emanuals/crdm/M050221C001DOC1_RevC_color_view.pdf",
    "Notes / gaps for this row": null
   },
   {
@@ -804,11 +804,11 @@
    "Compatible catheters (exact models)": "Catheters under P150005, P920047 and P020025 (S90, S113): IntellaNav MiFi OI (D21); STABLEPOINT (EU spec sheet only, S31) [GAP: US per-model list not obtained]",
    "Compatible mapping systems": "[GAP] Not stated in FDA record",
    "Pumps / accessories": "RF generator, remote control, irrigation pump, tubing set and foot pedal (S90)",
-   "Key output specs": "[GAP] Not found",
+   "Key output specs": "Maximum RF output 100 W (preset dependent); RF maximum output voltage 290 Vp; RF maximum output current 1.7 A; modes: power control (all presets), temperature control (small tip & high-power); power 115-120 V/230 V (50/60 Hz) (S306, generator specifications table)",
    "PMA number (supplement)": "P150005/S079; P920047/S133; P020025/S141",
    "FDA approval date": "07/17/2024",
-   "Source IDs": "S90, S113, S31",
-   "Source URLs (all for this row)": "[S90] https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpma/pma.cfm?id=P150005S079\n[S113] https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpma/pma.cfm?id=P920047S133\n[S31] https://www.bostonscientific.com/content/dam/bostonscientific/ep/Electrophysiology%20Portfolio/Rhythmia/intellanav-stablepoint/EP-815001-AB_STABLEPOINT_SPECSHEET.pdf",
+   "Source IDs": "S90, S113, S31, S306",
+   "Source URLs (all for this row)": "[S90] https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpma/pma.cfm?id=P150005S079\n[S113] https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpma/pma.cfm?id=P920047S133\n[S31] https://www.bostonscientific.com/content/dam/bostonscientific/ep/Electrophysiology%20Portfolio/Rhythmia/intellanav-stablepoint/EP-815001-AB_STABLEPOINT_SPECSHEET.pdf\n[S306] https://www.bostonscientific.com/us/en/healthcare-professionals/products/cardiac-ablation-generators/intellagen-cardiac-ablation-system/fp90000167.html",
    "Notes / gaps for this row": null
   },
   {
@@ -1801,11 +1801,11 @@
    "Electrode count / spacing (diagnostic) or imaging specs (ICE: 2D/3D/4D, frequency)": "2D (S179) [GAP: frequency]",
    "Deflection": "Bidirectional steering in 2 planes, left/right and posterior/anterior (S179)",
    "Compatible mapping systems (exact versions where stated)": "[GAP] Not stated",
-   "Compatible ultrasound consoles (ICE)": "Only on systems with which it was tested and found compatible (S179) [GAP: models]",
+   "Compatible ultrasound consoles (ICE)": "Only on systems with which it was tested and found compatible (S179); J&J US product page lists system compatibility: ACUSON Origin, ACUSON SC2000, ACUSON P500 (S308)",
    "FDA 510(k)/PMA number": "K233270",
    "FDA clearance date": "10/28/2023",
-   "Source IDs": "S179",
-   "Source URLs (all for this row)": "[S179] https://www.accessdata.fda.gov/cdrh_docs/pdf23/K233270.pdf",
+   "Source IDs": "S179, S308",
+   "Source URLs (all for this row)": "[S179] https://www.accessdata.fda.gov/cdrh_docs/pdf23/K233270.pdf\n[S308] https://www.jnjmedtech.com/en-US/products/cardiovascular/ultrasound-solutions/acunav-crystal-ultrasound-catheter/",
    "Notes / gaps for this row": "Predicate: AcuNav 8F/10F, K170263 (S179); not added as a row."
   },
   {
@@ -12140,6 +12140,46 @@
    "Source type": "OEM IFU (US)",
    "Used for device rows": "D17, G09, M02, PS23, PS24",
    "Accessed": "12/21/2026"
+  },
+  {
+   "Source ID": "S304",
+   "Title / description": "Medtronic Affera mapping and ablation system with Prism-2 software spec sheet (US; Caution: Federal law (USA)): HexaGen RF generator RF output voltage 0-240 V (rms), RF output current (peak) 0-3.75 A (rms), impedance operating range 20-120 ohm, temperature-controlled RF energy delivery; HexaPulse PF generator PF output voltage (peak) 3333 V, PF output current (peak) 57 A, impedance operating range 20-120 ohm, unipolar/biphasic PF energy delivery; order numbers AFR-00004 HexaGen, AFR-00008 HexaPulse",
+   "URL": "https://www.medtronic.com/content/dam/medtronic-wide/public/united-states/products/surgical-energy/ablation/cas-affera-prism-2-spec-sheet.pdf",
+   "Source type": "Manufacturer spec sheet (US)",
+   "Used for device rows": "G02, G03",
+   "Accessed": "12/25/2026"
+  },
+  {
+   "Source ID": "S305",
+   "Title / description": "Medtronic Affera Ablation System user manual (HexaGen RF Generator, HexaPulse PF Generator, HexaFlow Irrigation Pump; M050221C001 Rev C; Caution: Federal law (USA)), Table 7 technical specifications: HexaGen RF power output frequency 488 kHz, RF output voltage 0-240 VRMS, RF output current 0-3.75 ARMS, RF impedance operating range 20-120 ohm, temperature operating range 20-100 \u00b0C; HexaPulse PF output voltage (peak) 3333 Vpeak, PF output current (peak) 57 A, PF impedance operating range 20-120 ohm",
+   "URL": "https://www.medtronic.com/content/dam/emanuals/crdm/M050221C001DOC1_RevC_color_view.pdf",
+   "Source type": "OEM user manual (US)",
+   "Used for device rows": "G02, G03",
+   "Accessed": "12/25/2026"
+  },
+  {
+   "Source ID": "S306",
+   "Title / description": "Boston Scientific US product page, INTELLAGEN Cardiac Ablation System: generator specifications (maximum RF output 100 W preset dependent; RF maximum output voltage 290 Vp; RF maximum output current 1.7 A; power control and temperature control modes)",
+   "URL": "https://www.bostonscientific.com/us/en/healthcare-professionals/products/cardiac-ablation-generators/intellagen-cardiac-ablation-system/fp90000167.html",
+   "Source type": "Manufacturer product page (US)",
+   "Used for device rows": "G11",
+   "Accessed": "12/25/2026"
+  },
+  {
+   "Source ID": "S307",
+   "Title / description": "Boston Scientific US indications page, INTELLANAV MIFI OI Ablation Catheter (Federal law (USA) caution): \"Do not use this device: with a long sheath or a short introducer < 8.5F.\"",
+   "URL": "https://www.bostonscientific.com/en-US/products/catheters--ablation/intellanav-mifi-oi/intellanav-oi-indications.html",
+   "Source type": "Manufacturer product page (US)",
+   "Used for device rows": "D21",
+   "Accessed": "12/25/2026"
+  },
+  {
+   "Source ID": "S308",
+   "Title / description": "J&J MedTech US product page, AcuNav CRYSTAL Ultrasound Catheter: 9 F, insertion length 90 cm, system compatibility ACUSON Origin, ACUSON SC2000, ACUSON P500",
+   "URL": "https://www.jnjmedtech.com/en-US/products/cardiovascular/ultrasound-solutions/acunav-crystal-ultrasound-catheter/",
+   "Source type": "Manufacturer product page (US)",
+   "Used for device rows": "X24",
+   "Accessed": "12/25/2026"
   }
  ],
  "notes": [
@@ -12570,6 +12610,10 @@
   {
    "Category": "Checked 12/21/2026, no change",
    "Note": "Inquiry Steerable Diagnostic Catheter IFU ARTMT600181796 B (US+CE): Inquiry OEM has no Diagnostic & ICE row (left out 10/26/2026); IFU gives no per-model specs (\"See label for outer diameter\"), so no fill. Fast-Cath Duo/Trio ARTMT600160757 B, Fast-Cath Hemostasis ARTMT600160758 B, Fast-Cath Guiding Introducer ARTMT600160778 B: English sections carry the Federal law (U.S.) caution, but give no usable lengths (\"variety of French sizes and usable lengths\"), no curve names and no named catheters; A15 Fast-Cath gaps are logged as legacy (12/16 note). A14 Swartz is not named in the Guiding Introducer IFU. No values changed from these four PDFs."
+  },
+  {
+   "Category": "Gap fill 12/25/2026 (staged, internet US blank search)",
+   "Note": "Staged on branch ep-fill-2026-12-25; not live. Current USA commercially sold devices only; exact-model US official sources. Filled gaps: G02 HexaGen RF generator key output specs (S304 US spec sheet, S305 US user manual Table 7); G03 HexaPulse PF generator key output specs (S304, S305); G11 INTELLAGEN key output specs (S306 BSC US product page). Resolved partials: D21 INTELLANAV MIFI OI sheath size, minimum 8.5 F sheath/introducer (S307 BSC US indications page); X24 AcuNav Crystal compatible ultrasound consoles, ACUSON Origin / SC2000 / P500 (S308 J&J US product page). Checked, no fill: Volt and TactiFlex Duo SSEDs (P250022B, P220013S028B) still 404; QDOT MICRO US page shows \"Length: 115 cm\" but the label-to-value pairing is ambiguous in the page layout, not used; A10 VersaCross Connect VXA-AG (US brochure/IFUs give dimensions for the VIZIGO and FARADRIVE versions, not VXA-AG); D22 FlexAbility ring count (SSED figure labels \"Ring Electrode\" without a count); D21 mini-electrode count (US page says three ring electrodes, not mini-electrode count). Legacy skipped: A14 Swartz, A15 Fast-Cath."
   }
  ],
  "categories": [
